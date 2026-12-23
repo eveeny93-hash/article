@@ -1,0 +1,2 @@
+model,n_pkts,seed,max_train,positive_labels,positive_category,pass_cost,n_test_total,gain_theory,gain_ref,gain_star,gain_correction,gain_theory_ci_low,gain_theory_ci_high,gain_ref_ci_low,gain_ref_ci_high,gain_star_ci_low,gain_star_ci_high,gain_correction_ci_low,gain_correction_ci_high
+Random Forest,10,42,5000,google-www,Search,1503.0,57140,0.3103658254704559,0.1684999919618041,0.29371349165513916,0.14186583350865176,0.2811941494252852,0.3432342878773184,0.0910547532723711,0.24663376217945154,0.2637631721406554,0.326051495631005,0.0665422710056039,0.23315801943561468

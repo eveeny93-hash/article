@@ -1,0 +1,1030 @@
+fold,model,n_pkts,seed,max_train,positive_labels,positive_category,bin,bin_low,bin_high,count,mean_probability,observed_positive_rate
+1,Random Forest,5,42,20000,microsoft-update,Software updates,0,0.0,0.1,13816,0.00010966643856047447,0.00028951939779965256
+1,Random Forest,5,42,20000,microsoft-update,Software updates,1,0.1,0.2,19,0.10526315789473682,0.2631578947368421
+1,Random Forest,5,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,2,0.3615984405458089,1.0
+1,Random Forest,5,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.7855750487329436,1.0
+1,Random Forest,5,42,20000,microsoft-update,Software updates,8,0.8,0.9,16,0.8421052631578947,0.9375
+1,Random Forest,5,42,20000,microsoft-update,Software updates,9,0.9,1.0,431,0.9927171867363075,0.9930394431554525
+1,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,0,0.0,0.1,13839,0.00026829670944595403,0.000939374232242214
+1,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,4,0.4,0.5,7,0.4519392531512497,0.8571428571428571
+1,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.7798422126827267,1.0
+1,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,8,0.8,0.9,10,0.8571428571428571,0.9
+1,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,9,0.9,1.0,428,0.9955643590052817,0.9953271028037384
+2,Random Forest,5,42,20000,microsoft-update,Software updates,0,0.0,0.1,27309,0.0003567904975090638,0.00010985389432055367
+2,Random Forest,5,42,20000,microsoft-update,Software updates,1,0.1,0.2,3,0.1111111111111111,0.0
+2,Random Forest,5,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,26,0.380952380952381,0.11538461538461539
+2,Random Forest,5,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,3,0.5743398471549958,0.0
+2,Random Forest,5,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,40,0.6110246168747779,0.75
+2,Random Forest,5,42,20000,microsoft-update,Software updates,8,0.8,0.9,12,0.8621724057105772,0.75
+2,Random Forest,5,42,20000,microsoft-update,Software updates,9,0.9,1.0,1177,0.9916925638890786,0.9974511469838573
+2,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,0,0.0,0.1,27291,0.0002740402485521474,7.328423289729215e-05
+2,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,1,0.1,0.2,43,0.15157439439988515,0.11627906976744186
+2,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,3,0.3,0.3333333333333333
+2,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,4,0.4,0.5,12,0.4000000000000001,0.08333333333333333
+2,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,8,0.5178571428571428,0.5
+2,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,3,0.6777705942408946,0.0
+2,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,9,0.9,1.0,1210,0.9916335917821346,0.996694214876033
+3,Random Forest,5,42,20000,microsoft-update,Software updates,0,0.0,0.1,13676,0.0003440442489726534,0.0
+3,Random Forest,5,42,20000,microsoft-update,Software updates,1,0.1,0.2,19,0.11111111111111112,0.0
+3,Random Forest,5,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,6,0.5119047619047619,0.3333333333333333
+3,Random Forest,5,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6428571428571427,0.0
+3,Random Forest,5,42,20000,microsoft-update,Software updates,8,0.8,0.9,3,0.8571428571428571,0.3333333333333333
+3,Random Forest,5,42,20000,microsoft-update,Software updates,9,0.9,1.0,580,0.9972219590754074,0.996551724137931
+3,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,0,0.0,0.1,13668,0.00047254516099519574,0.0
+3,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,1,0.1,0.2,6,0.13286102210540052,0.0
+3,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,29,0.22940608234847318,0.20689655172413793
+3,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,4,0.32751175424158446,0.25
+3,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,6,0.7000000000000001,0.5
+3,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,8,0.8,0.9,2,0.8461538461538461,0.5
+3,Градиентный бустинг,5,42,20000,microsoft-update,Software updates,9,0.9,1.0,570,1.0,1.0
+1,Random Forest,10,42,5000,microsoft-update,Software updates,0,0.0,0.1,13787,0.00036883766121453804,0.0007978530499746138
+1,Random Forest,10,42,5000,microsoft-update,Software updates,1,0.1,0.2,39,0.10683760683760685,0.23076923076923078
+1,Random Forest,10,42,5000,microsoft-update,Software updates,3,0.30000000000000004,0.4,39,0.3469079939668176,0.41025641025641024
+1,Random Forest,10,42,5000,microsoft-update,Software updates,4,0.4,0.5,1,0.41470588235294065,1.0
+1,Random Forest,10,42,5000,microsoft-update,Software updates,5,0.5,0.6000000000000001,6,0.6,0.8333333333333334
+1,Random Forest,10,42,5000,microsoft-update,Software updates,9,0.9,1.0,413,1.0,1.0
+1,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,0,0.0,0.1,13771,0.00014049641225472457,0.0005809309418342895
+1,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,2,0.2,0.30000000000000004,89,0.2574478767281463,0.3146067415730337
+1,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,3,0.30000000000000004,0.4,12,0.3703251689784433,0.6666666666666666
+1,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,8,0.8,0.9,14,0.8888888888888891,0.9285714285714286
+1,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,9,0.9,1.0,399,1.0,0.9974937343358395
+2,Random Forest,10,42,5000,microsoft-update,Software updates,0,0.0,0.1,27268,0.0006756466794815453,7.334604664808566e-05
+2,Random Forest,10,42,5000,microsoft-update,Software updates,1,0.1,0.2,64,0.1611328125,0.140625
+2,Random Forest,10,42,5000,microsoft-update,Software updates,3,0.30000000000000004,0.4,15,0.36666666666666653,0.13333333333333333
+2,Random Forest,10,42,5000,microsoft-update,Software updates,4,0.4,0.5,1,0.46904761904761905,1.0
+2,Random Forest,10,42,5000,microsoft-update,Software updates,5,0.5,0.6000000000000001,28,0.5865587614356087,0.4642857142857143
+2,Random Forest,10,42,5000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6800000000000005,0.0
+2,Random Forest,10,42,5000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.7599999999999998,1.0
+2,Random Forest,10,42,5000,microsoft-update,Software updates,9,0.9,1.0,1192,1.0,0.9991610738255033
+2,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,0,0.0,0.1,27182,0.00046184297345091673,0.0002943124126260025
+2,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,1,0.1,0.2,83,0.11426470971726847,0.024096385542168676
+2,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,2,0.2,0.30000000000000004,31,0.20689655172413793,0.03225806451612903
+2,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,3,0.30000000000000004,0.4,37,0.32791395417839503,0.21621621621621623
+2,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,4,0.4,0.5,11,0.4378124380136626,0.45454545454545453
+2,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,5,0.5,0.6000000000000001,39,0.5268070276770346,0.4358974358974359
+2,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,8,0.6696020226299044,0.625
+2,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.7187519059168995,1.0
+2,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,8,0.8,0.9,24,0.8070926999774878,0.8333333333333334
+2,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,9,0.9,1.0,1154,1.0,0.9982668977469671
+3,Random Forest,10,42,5000,microsoft-update,Software updates,0,0.0,0.1,13640,0.0011134434026760453,0.0001466275659824047
+3,Random Forest,10,42,5000,microsoft-update,Software updates,1,0.1,0.2,59,0.1083836612767063,0.03389830508474576
+3,Random Forest,10,42,5000,microsoft-update,Software updates,2,0.2,0.30000000000000004,5,0.25,0.2
+3,Random Forest,10,42,5000,microsoft-update,Software updates,3,0.30000000000000004,0.4,2,0.3267045454545455,0.0
+3,Random Forest,10,42,5000,microsoft-update,Software updates,4,0.4,0.5,5,0.4392045454545455,0.6
+3,Random Forest,10,42,5000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.75,0.0
+3,Random Forest,10,42,5000,microsoft-update,Software updates,9,0.9,1.0,573,1.0,1.0
+3,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,0,0.0,0.1,13651,0.0009054024395489307,0.00036627353307450004
+3,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,1,0.1,0.2,40,0.1375510181824707,0.05
+3,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,2,0.2,0.30000000000000004,8,0.23076923076923078,0.0
+3,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,3,0.30000000000000004,0.4,1,0.39359058881682174,0.0
+3,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,4,0.4,0.5,7,0.4074074074074074,0.0
+3,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,10,0.6949657506224406,0.7
+3,Градиентный бустинг,10,42,5000,microsoft-update,Software updates,9,0.9,1.0,568,0.9987811484290359,0.9982394366197183
+1,Random Forest,10,42,10000,microsoft-update,Software updates,0,0.0,0.1,13808,0.00030516196919092085,0.0010139049826187717
+1,Random Forest,10,42,10000,microsoft-update,Software updates,2,0.2,0.30000000000000004,46,0.22857142857142845,0.30434782608695654
+1,Random Forest,10,42,10000,microsoft-update,Software updates,3,0.30000000000000004,0.4,1,0.3380952380952379,0.0
+1,Random Forest,10,42,10000,microsoft-update,Software updates,5,0.5,0.6000000000000001,1,0.5571428571428565,0.0
+1,Random Forest,10,42,10000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,16,0.6666666666666666,0.875
+1,Random Forest,10,42,10000,microsoft-update,Software updates,8,0.8,0.9,1,0.8666666666666669,1.0
+1,Random Forest,10,42,10000,microsoft-update,Software updates,9,0.9,1.0,412,1.0,1.0
+1,Градиентный бустинг,10,42,10000,microsoft-update,Software updates,0,0.0,0.1,13758,0.00023265154235062405,0.0005814798662596307
+1,Градиентный бустинг,10,42,10000,microsoft-update,Software updates,1,0.1,0.2,101,0.15217391304347827,0.2376237623762376
+1,Градиентный бустинг,10,42,10000,microsoft-update,Software updates,3,0.30000000000000004,0.4,1,0.38286080302538966,1.0
+1,Градиентный бустинг,10,42,10000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6462940971348194,1.0
+1,Градиентный бустинг,10,42,10000,microsoft-update,Software updates,7,0.7000000000000001,0.8,2,0.7766550276931599,0.5
+1,Градиентный бустинг,10,42,10000,microsoft-update,Software updates,9,0.9,1.0,422,0.9973837749777555,0.995260663507109
+2,Random Forest,10,42,10000,microsoft-update,Software updates,0,0.0,0.1,27308,0.0006850319710570599,0.0001098579170938919
+2,Random Forest,10,42,10000,microsoft-update,Software updates,1,0.1,0.2,2,0.18100324662974882,0.0
+2,Random Forest,10,42,10000,microsoft-update,Software updates,2,0.2,0.30000000000000004,22,0.23693708072319594,0.09090909090909091
+2,Random Forest,10,42,10000,microsoft-update,Software updates,5,0.5,0.6000000000000001,35,0.5714285714285715,0.4857142857142857
+2,Random Forest,10,42,10000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,4,0.6651121055049102,0.5
+2,Random Forest,10,42,10000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.7582483374397776,1.0
+2,Random Forest,10,42,10000,microsoft-update,Software updates,8,0.8,0.9,11,0.875,0.7272727272727273
+2,Random Forest,10,42,10000,microsoft-update,Software updates,9,0.9,1.0,1187,0.9994102780117944,0.9991575400168492
+2,Градиентный бустинг,10,42,10000,microsoft-update,Software updates,0,0.0,0.1,27242,0.00026283235037868983,3.6708024374128185e-05
+2,Градиентный бустинг,10,42,10000,microsoft-update,Software updates,1,0.1,0.2,85,0.11448918781071131,0.058823529411764705
+2,Градиентный бустинг,10,42,10000,microsoft-update,Software updates,2,0.2,0.30000000000000004,2,0.3,0.0
+2,Градиентный бустинг,10,42,10000,microsoft-update,Software updates,4,0.4,0.5,21,0.48936170212765956,0.14285714285714285
+2,Градиентный бустинг,10,42,10000,microsoft-update,Software updates,5,0.5,0.6000000000000001,11,0.5928200397150857,0.2727272727272727
+2,Градиентный бустинг,10,42,10000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,9,0.6470588235294118,0.8888888888888888
+2,Градиентный бустинг,10,42,10000,microsoft-update,Software updates,9,0.9,1.0,1200,0.997849862223749,0.9991666666666666
+3,Random Forest,10,42,10000,microsoft-update,Software updates,0,0.0,0.1,13698,0.0007294681002664569,7.30033581544751e-05
+3,Random Forest,10,42,10000,microsoft-update,Software updates,3,0.30000000000000004,0.4,5,0.39285714285714285,0.2
+3,Random Forest,10,42,10000,microsoft-update,Software updates,5,0.5,0.6000000000000001,7,0.5059523809523809,0.5714285714285714
+3,Random Forest,10,42,10000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6666666666666666,1.0
+3,Random Forest,10,42,10000,microsoft-update,Software updates,9,0.9,1.0,574,1.0,1.0
+3,Градиентный бустинг,10,42,10000,microsoft-update,Software updates,0,0.0,0.1,13691,0.0006573600784100218,0.00043824410196479437
+3,Градиентный бустинг,10,42,10000,microsoft-update,Software updates,1,0.1,0.2,2,0.16666666666666666,0.0
+3,Градиентный бустинг,10,42,10000,microsoft-update,Software updates,3,0.30000000000000004,0.4,20,0.37142857142857155,0.2
+3,Градиентный бустинг,10,42,10000,microsoft-update,Software updates,5,0.5,0.6000000000000001,1,0.548396722027096,0.0
+3,Градиентный бустинг,10,42,10000,microsoft-update,Software updates,9,0.9,1.0,571,0.9994611343122726,1.0
+1,Random Forest,10,42,20000,microsoft-update,Software updates,0,0.0,0.1,13817,0.00025870073714311234,0.0008684953318375914
+1,Random Forest,10,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,20,0.26679218079454425,0.4
+1,Random Forest,10,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,5,0.3490599423524059,0.6
+1,Random Forest,10,42,20000,microsoft-update,Software updates,4,0.4,0.5,10,0.4236408884614196,0.5
+1,Random Forest,10,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,1,0.5883557008598812,0.0
+1,Random Forest,10,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,6,0.6666666666666666,0.5
+1,Random Forest,10,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,16,0.7796001338516013,0.875
+1,Random Forest,10,42,20000,microsoft-update,Software updates,9,0.9,1.0,410,0.9997719154722695,1.0
+1,SVM (RBF),10,42,20000,microsoft-update,Software updates,0,0.0,0.1,13784,0.0014875780163250388,0.0021764364480557166
+1,SVM (RBF),10,42,20000,microsoft-update,Software updates,1,0.1,0.2,20,0.1702734787855585,0.2
+1,SVM (RBF),10,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,58,0.29137931034482756,0.3275862068965517
+1,SVM (RBF),10,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,11,0.33604344223430843,0.6363636363636364
+1,SVM (RBF),10,42,20000,microsoft-update,Software updates,4,0.4,0.5,11,0.43387005905166304,0.8181818181818182
+1,SVM (RBF),10,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,1,0.5225566970846512,0.0
+1,SVM (RBF),10,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,22,0.7155081985476432,0.6363636363636364
+1,SVM (RBF),10,42,20000,microsoft-update,Software updates,9,0.9,1.0,378,0.9969143467147238,0.9841269841269841
+1,k-NN,10,42,20000,microsoft-update,Software updates,0,0.0,0.1,13803,0.0021254073124339417,0.0032601608346011736
+1,k-NN,10,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,8,0.3,0.5
+1,k-NN,10,42,20000,microsoft-update,Software updates,4,0.4,0.5,62,0.4262192780337942,0.41935483870967744
+1,k-NN,10,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,12,0.5,0.16666666666666666
+1,k-NN,10,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,79,0.7538461538461539,0.7341772151898734
+1,k-NN,10,42,20000,microsoft-update,Software updates,9,0.9,1.0,321,1.0,0.9968847352024922
+1,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,0,0.0,0.1,13804,0.00028519574799066634,0.000651984931903796
+1,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,22,0.2333916083916084,0.22727272727272727
+1,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,23,0.33385143395064537,0.5217391304347826
+1,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,1,0.5902265634121859,0.0
+1,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6196334708184901,1.0
+1,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.7193238887327257,0.0
+1,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,8,0.8,0.9,29,0.8015718913527605,0.8620689655172413
+1,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,9,0.9,1.0,404,0.997604021194678,0.9975247524752475
+1,Нейронная сеть (MLP),10,42,20000,microsoft-update,Software updates,0,0.0,0.1,13828,0.0015454099844589128,0.0026034133641886026
+1,Нейронная сеть (MLP),10,42,20000,microsoft-update,Software updates,1,0.1,0.2,22,0.125,0.2727272727272727
+1,Нейронная сеть (MLP),10,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,1,0.24963258000885913,0.0
+1,Нейронная сеть (MLP),10,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,4,0.34400393287573366,0.25
+1,Нейронная сеть (MLP),10,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,36,0.57758386692461,0.6388888888888888
+1,Нейронная сеть (MLP),10,42,20000,microsoft-update,Software updates,9,0.9,1.0,394,0.9985717299177321,0.9873096446700508
+1,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,0,0.0,0.1,13758,0.002266060231504333,0.0034888791975577847
+1,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,39,0.2708898571189767,0.23076923076923078
+1,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,4,0.4,0.5,90,0.425287356321839,0.3888888888888889
+1,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,56,0.6612903225806451,0.7678571428571429
+1,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,23,0.7482999241677205,0.6956521739130435
+1,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,9,0.9,1.0,319,0.9660368454055334,0.9529780564263323
+1,Дерево решений,10,42,20000,microsoft-update,Software updates,0,0.0,0.1,13818,0.0005051233944292104,0.0012302793457808655
+1,Дерево решений,10,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,18,0.3529411764705882,0.3888888888888889
+1,Дерево решений,10,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,18,0.5454545454545454,0.6111111111111112
+1,Дерево решений,10,42,20000,microsoft-update,Software updates,8,0.8,0.9,8,0.8,1.0
+1,Дерево решений,10,42,20000,microsoft-update,Software updates,9,0.9,1.0,423,0.9645569620253164,0.9739952718676123
+2,Random Forest,10,42,20000,microsoft-update,Software updates,0,0.0,0.1,27304,0.00042292251787571,7.32493407559332e-05
+2,Random Forest,10,42,20000,microsoft-update,Software updates,1,0.1,0.2,28,0.13369047619047622,0.0
+2,Random Forest,10,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,12,0.2337962962962963,0.08333333333333333
+2,Random Forest,10,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,1,0.375,1.0
+2,Random Forest,10,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,12,0.5916666666666665,0.25
+2,Random Forest,10,42,20000,microsoft-update,Software updates,8,0.8,0.9,4,0.8571428571428571,1.0
+2,Random Forest,10,42,20000,microsoft-update,Software updates,9,0.9,1.0,1209,0.9994360478231448,0.9991728701406121
+2,SVM (RBF),10,42,20000,microsoft-update,Software updates,0,0.0,0.1,27200,0.0017523894092639914,0.0008455882352941176
+2,SVM (RBF),10,42,20000,microsoft-update,Software updates,1,0.1,0.2,124,0.15075376884422112,0.11290322580645161
+2,SVM (RBF),10,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,72,0.25,0.3194444444444444
+2,SVM (RBF),10,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,21,0.34375,0.7142857142857143
+2,SVM (RBF),10,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,12,0.5062795408503874,0.6666666666666666
+2,SVM (RBF),10,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.676972442269208,1.0
+2,SVM (RBF),10,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,23,0.702702702702703,0.9130434782608695
+2,SVM (RBF),10,42,20000,microsoft-update,Software updates,9,0.9,1.0,1117,0.9984595437285835,0.9973142345568488
+2,k-NN,10,42,20000,microsoft-update,Software updates,0,0.0,0.1,27169,0.0020185444604358224,0.0007729397475063492
+2,k-NN,10,42,20000,microsoft-update,Software updates,1,0.1,0.2,167,0.12432432432432433,0.1317365269461078
+2,k-NN,10,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,26,0.2727272727272727,0.6923076923076923
+2,k-NN,10,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,28,0.32142857142857145,0.6785714285714286
+2,k-NN,10,42,20000,microsoft-update,Software updates,4,0.4,0.5,100,0.47956825396825403,0.67
+2,k-NN,10,42,20000,microsoft-update,Software updates,9,0.9,1.0,1080,0.9932135508524396,0.9925925925925926
+2,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,0,0.0,0.1,27304,0.0004912612247201366,7.32493407559332e-05
+2,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,1,0.1,0.2,42,0.12380952380952381,0.14285714285714285
+2,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,4,0.4,0.5,7,0.4507755774437148,0.0
+2,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,3,0.5798363956260121,0.0
+2,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,5,0.6363636363636364,0.6
+2,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,3,0.735822335965885,0.6666666666666666
+2,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,9,0.9,1.0,1206,0.9993536632215418,1.0
+2,Нейронная сеть (MLP),10,42,20000,microsoft-update,Software updates,0,0.0,0.1,27334,0.0037532971693936073,0.0023779907807126655
+2,Нейронная сеть (MLP),10,42,20000,microsoft-update,Software updates,1,0.1,0.2,71,0.09999999999999996,0.2676056338028169
+2,Нейронная сеть (MLP),10,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,8,0.3167724185193773,0.375
+2,Нейронная сеть (MLP),10,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6062791874388542,0.0
+2,Нейронная сеть (MLP),10,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,34,0.7349444768845406,0.7647058823529411
+2,Нейронная сеть (MLP),10,42,20000,microsoft-update,Software updates,8,0.8,0.9,112,0.8688524590163934,0.8839285714285714
+2,Нейронная сеть (MLP),10,42,20000,microsoft-update,Software updates,9,0.9,1.0,1010,0.9952649530033887,0.997029702970297
+2,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,0,0.0,0.1,27133,0.003160538803020482,0.001584786053882726
+2,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,1,0.1,0.2,126,0.12436571458949375,0.0873015873015873
+2,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,1,0.20371843482829108,0.0
+2,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,36,0.33480790753181267,0.3055555555555556
+2,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,4,0.4,0.5,39,0.4480770013314678,0.48717948717948717
+2,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,59,0.528072033898305,0.559322033898305
+2,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,142,0.6075949367088609,0.795774647887324
+2,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,61,0.7053576680869903,0.7377049180327869
+2,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,8,0.8,0.9,80,0.8416587911755883,0.85
+2,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,9,0.9,1.0,893,0.9502621319221137,0.9809630459126539
+2,Дерево решений,10,42,20000,microsoft-update,Software updates,0,0.0,0.1,27271,0.0010167294389356795,0.0003300209013237505
+2,Дерево решений,10,42,20000,microsoft-update,Software updates,1,0.1,0.2,13,0.11111111111111113,0.0
+2,Дерево решений,10,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,56,0.2191780821917808,0.23214285714285715
+2,Дерево решений,10,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,18,0.5483870967741935,0.6111111111111112
+2,Дерево решений,10,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,25,0.68,0.64
+2,Дерево решений,10,42,20000,microsoft-update,Software updates,8,0.8,0.9,57,0.8828041764329851,0.8070175438596491
+2,Дерево решений,10,42,20000,microsoft-update,Software updates,9,0.9,1.0,1130,0.9855832241153342,0.9946902654867257
+3,Random Forest,10,42,20000,microsoft-update,Software updates,0,0.0,0.1,13677,0.0005051638484725503,0.0
+3,Random Forest,10,42,20000,microsoft-update,Software updates,1,0.1,0.2,14,0.15476190476190474,0.07142857142857142
+3,Random Forest,10,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,8,0.29607653977516646,0.0
+3,Random Forest,10,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,8,0.5625,0.375
+3,Random Forest,10,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,3,0.6666666666666666,1.0
+3,Random Forest,10,42,20000,microsoft-update,Software updates,8,0.8,0.9,1,0.8333333333333334,0.0
+3,Random Forest,10,42,20000,microsoft-update,Software updates,9,0.9,1.0,574,1.0,1.0
+3,SVM (RBF),10,42,20000,microsoft-update,Software updates,0,0.0,0.1,13637,0.0016095894849347783,0.0002199897338124221
+3,SVM (RBF),10,42,20000,microsoft-update,Software updates,1,0.1,0.2,29,0.1388888888888889,0.13793103448275862
+3,SVM (RBF),10,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,10,0.2,0.3
+3,SVM (RBF),10,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,17,0.39285714285714285,0.23529411764705882
+3,SVM (RBF),10,42,20000,microsoft-update,Software updates,4,0.4,0.5,2,0.4220262658636432,0.0
+3,SVM (RBF),10,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,4,0.5,0.25
+3,SVM (RBF),10,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,24,0.627906976744186,0.4583333333333333
+3,SVM (RBF),10,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,2,0.7571778580637241,0.5
+3,SVM (RBF),10,42,20000,microsoft-update,Software updates,8,0.8,0.9,11,0.816602264026844,0.6363636363636364
+3,SVM (RBF),10,42,20000,microsoft-update,Software updates,9,0.9,1.0,549,0.9911398020579135,0.9963570127504554
+3,k-NN,10,42,20000,microsoft-update,Software updates,0,0.0,0.1,13561,0.0010989010989010987,0.0002212226237003171
+3,k-NN,10,42,20000,microsoft-update,Software updates,1,0.1,0.2,117,0.14951420848856747,0.10256410256410256
+3,k-NN,10,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,9,0.3157894736842105,0.2222222222222222
+3,k-NN,10,42,20000,microsoft-update,Software updates,4,0.4,0.5,42,0.49090909090909096,0.3333333333333333
+3,k-NN,10,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,13,0.7,0.8461538461538461
+3,k-NN,10,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,9,0.7142857142857143,0.7777777777777778
+3,k-NN,10,42,20000,microsoft-update,Software updates,9,0.9,1.0,534,0.9840425531914894,0.9962546816479401
+3,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,0,0.0,0.1,13702,0.0006528701395461494,0.00029192818566632606
+3,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,1,0.3333333333333333,0.0
+3,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,4,0.4,0.5,3,0.4268406116954299,0.0
+3,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,1,0.5,0.0
+3,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.76042239173176,1.0
+3,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,8,0.8,0.9,2,0.8,1.0
+3,Градиентный бустинг,10,42,20000,microsoft-update,Software updates,9,0.9,1.0,575,0.9996019513160518,0.9982608695652174
+3,Нейронная сеть (MLP),10,42,20000,microsoft-update,Software updates,0,0.0,0.1,13664,0.0015072065172624357,0.0003659250585480094
+3,Нейронная сеть (MLP),10,42,20000,microsoft-update,Software updates,1,0.1,0.2,41,0.16393442622950818,0.04878048780487805
+3,Нейронная сеть (MLP),10,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,18,0.5706349206349206,0.7222222222222222
+3,Нейронная сеть (MLP),10,42,20000,microsoft-update,Software updates,8,0.8,0.9,6,0.857187103348304,1.0
+3,Нейронная сеть (MLP),10,42,20000,microsoft-update,Software updates,9,0.9,1.0,556,0.9978329810723657,0.9982014388489209
+3,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,0,0.0,0.1,13639,0.0036485268001219765,0.0011731065327370042
+3,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,1,0.1,0.2,4,0.14608209134032005,0.25
+3,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,19,0.22222222222222224,0.2631578947368421
+3,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,1,0.3333333333333333,0.0
+3,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,31,0.5434782608695652,0.3548387096774194
+3,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,48,0.6666666666666666,0.625
+3,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,23,0.7525771698361813,0.43478260869565216
+3,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,8,0.8,0.9,12,0.8524428080057249,0.9166666666666666
+3,Логистическая регрессия,10,42,20000,microsoft-update,Software updates,9,0.9,1.0,508,0.9672230890968874,0.9783464566929134
+3,Дерево решений,10,42,20000,microsoft-update,Software updates,0,0.0,0.1,13681,0.001141956071185699,0.00014618814414151012
+3,Дерево решений,10,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,19,0.27272727272727265,0.3157894736842105
+3,Дерево решений,10,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,3,0.5,0.3333333333333333
+3,Дерево решений,10,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,11,0.7916666666666667,0.45454545454545453
+3,Дерево решений,10,42,20000,microsoft-update,Software updates,8,0.8,0.9,8,0.8888888888888888,0.875
+3,Дерево решений,10,42,20000,microsoft-update,Software updates,9,0.9,1.0,563,0.9939088355007476,0.9946714031971581
+1,Random Forest,20,42,20000,microsoft-update,Software updates,0,0.0,0.1,13825,0.00023944628047639836,0.0010126582278481013
+1,Random Forest,20,42,20000,microsoft-update,Software updates,1,0.1,0.2,3,0.12518218339776963,0.3333333333333333
+1,Random Forest,20,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,10,0.2,0.7
+1,Random Forest,20,42,20000,microsoft-update,Software updates,4,0.4,0.5,1,0.411338749144858,0.0
+1,Random Forest,20,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,20,0.611111111111111,0.45
+1,Random Forest,20,42,20000,microsoft-update,Software updates,8,0.8,0.9,21,0.888888888888889,0.9047619047619048
+1,Random Forest,20,42,20000,microsoft-update,Software updates,9,0.9,1.0,405,1.0,1.0
+1,Градиентный бустинг,20,42,20000,microsoft-update,Software updates,0,0.0,0.1,13807,0.00018402377971540613,0.0006518432679075831
+1,Градиентный бустинг,20,42,20000,microsoft-update,Software updates,1,0.1,0.2,34,0.14407046240956273,0.20588235294117646
+1,Градиентный бустинг,20,42,20000,microsoft-update,Software updates,8,0.8,0.9,29,0.8095238095238098,0.8620689655172413
+1,Градиентный бустинг,20,42,20000,microsoft-update,Software updates,9,0.9,1.0,415,0.9951085898118549,0.9975903614457832
+2,Random Forest,20,42,20000,microsoft-update,Software updates,0,0.0,0.1,27335,0.0004538634876036112,7.316627034936895e-05
+2,Random Forest,20,42,20000,microsoft-update,Software updates,1,0.1,0.2,7,0.14285714285714282,0.14285714285714285
+2,Random Forest,20,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,5,0.25,0.0
+2,Random Forest,20,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,4,0.35416666666666674,0.0
+2,Random Forest,20,42,20000,microsoft-update,Software updates,4,0.4,0.5,1,0.45833333333333337,1.0
+2,Random Forest,20,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,3,0.5,0.6666666666666666
+2,Random Forest,20,42,20000,microsoft-update,Software updates,9,0.9,1.0,1215,0.9995610425240055,0.9983539094650206
+2,Градиентный бустинг,20,42,20000,microsoft-update,Software updates,0,0.0,0.1,27321,0.0002312425429313834,0.00014640752534680283
+2,Градиентный бустинг,20,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,23,0.2972972972972973,0.21739130434782608
+2,Градиентный бустинг,20,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,17,0.52,0.23529411764705882
+2,Градиентный бустинг,20,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,8,0.78125,0.625
+2,Градиентный бустинг,20,42,20000,microsoft-update,Software updates,8,0.8,0.9,12,0.8666666666666668,1.0
+2,Градиентный бустинг,20,42,20000,microsoft-update,Software updates,9,0.9,1.0,1189,1.0,1.0
+3,Random Forest,20,42,20000,microsoft-update,Software updates,0,0.0,0.1,13693,0.0005598393007289457,0.0
+3,Random Forest,20,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,16,0.5185185185185185,0.3125
+3,Random Forest,20,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.786549919198842,1.0
+3,Random Forest,20,42,20000,microsoft-update,Software updates,8,0.8,0.9,3,0.8181818181818182,1.0
+3,Random Forest,20,42,20000,microsoft-update,Software updates,9,0.9,1.0,572,1.0,1.0
+3,Градиентный бустинг,20,42,20000,microsoft-update,Software updates,0,0.0,0.1,13689,0.0006241583769632072,0.00021915406530791147
+3,Градиентный бустинг,20,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,6,0.28571428571428564,0.16666666666666666
+3,Градиентный бустинг,20,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,9,0.31651059764034506,0.1111111111111111
+3,Градиентный бустинг,20,42,20000,microsoft-update,Software updates,4,0.4,0.5,1,0.4,0.0
+3,Градиентный бустинг,20,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6666666666666666,0.0
+3,Градиентный бустинг,20,42,20000,microsoft-update,Software updates,8,0.8,0.9,10,0.8571428571428571,0.7
+3,Градиентный бустинг,20,42,20000,microsoft-update,Software updates,9,0.9,1.0,569,0.9995606326889279,1.0
+1,Random Forest,30,42,20000,microsoft-update,Software updates,0,0.0,0.1,13829,0.00022329250762253875,0.0007954298937016415
+1,Random Forest,30,42,20000,microsoft-update,Software updates,1,0.1,0.2,1,0.1468253968253968,1.0
+1,Random Forest,30,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,12,0.22222222222222224,0.5833333333333334
+1,Random Forest,30,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,4,0.6666666666666666,0.75
+1,Random Forest,30,42,20000,microsoft-update,Software updates,8,0.8,0.9,10,0.8020512820512821,0.7
+1,Random Forest,30,42,20000,microsoft-update,Software updates,9,0.9,1.0,429,0.9969517661825353,0.993006993006993
+1,Градиентный бустинг,30,42,20000,microsoft-update,Software updates,0,0.0,0.1,13810,0.00033456046216664547,0.0007965242577842144
+1,Градиентный бустинг,30,42,20000,microsoft-update,Software updates,1,0.1,0.2,32,0.14041940789473684,0.25
+1,Градиентный бустинг,30,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,1,0.23800153767741572,1.0
+1,Градиентный бустинг,30,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,1,0.3369742980019474,0.0
+1,Градиентный бустинг,30,42,20000,microsoft-update,Software updates,8,0.8,0.9,27,0.8000000000000002,0.8518518518518519
+1,Градиентный бустинг,30,42,20000,microsoft-update,Software updates,9,0.9,1.0,414,0.995571658615137,0.9951690821256038
+2,Random Forest,30,42,20000,microsoft-update,Software updates,0,0.0,0.1,27274,0.0002275023641548157,3.666495563540368e-05
+2,Random Forest,30,42,20000,microsoft-update,Software updates,1,0.1,0.2,73,0.10714285714285711,0.0273972602739726
+2,Random Forest,30,42,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,3,0.5,0.6666666666666666
+2,Random Forest,30,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,5,0.7272727272727273,0.4
+2,Random Forest,30,42,20000,microsoft-update,Software updates,8,0.8,0.9,5,0.8947368421052632,0.6
+2,Random Forest,30,42,20000,microsoft-update,Software updates,9,0.9,1.0,1210,0.9999420037697551,0.9991735537190083
+2,Градиентный бустинг,30,42,20000,microsoft-update,Software updates,0,0.0,0.1,27312,0.00019349986670354644,0.00014645577035735208
+2,Градиентный бустинг,30,42,20000,microsoft-update,Software updates,1,0.1,0.2,16,0.15561544848634282,0.0625
+2,Градиентный бустинг,30,42,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,18,0.2572243987165204,0.1111111111111111
+2,Градиентный бустинг,30,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,2,0.3338132229783559,0.0
+2,Градиентный бустинг,30,42,20000,microsoft-update,Software updates,4,0.4,0.5,15,0.44400593602803523,0.4
+2,Градиентный бустинг,30,42,20000,microsoft-update,Software updates,9,0.9,1.0,1207,0.9984636949046537,0.9991714995857498
+3,Random Forest,30,42,20000,microsoft-update,Software updates,0,0.0,0.1,13688,0.0004964766971725224,0.0
+3,Random Forest,30,42,20000,microsoft-update,Software updates,1,0.1,0.2,1,0.10232809801025639,0.0
+3,Random Forest,30,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,10,0.3888888888888889,0.0
+3,Random Forest,30,42,20000,microsoft-update,Software updates,4,0.4,0.5,6,0.42857142857142855,0.5
+3,Random Forest,30,42,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,4,0.6666666666666666,0.5
+3,Random Forest,30,42,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.7142857142857143,1.0
+3,Random Forest,30,42,20000,microsoft-update,Software updates,8,0.8,0.9,1,0.8571428571428571,1.0
+3,Random Forest,30,42,20000,microsoft-update,Software updates,9,0.9,1.0,574,0.9998944806801077,1.0
+3,Градиентный бустинг,30,42,20000,microsoft-update,Software updates,0,0.0,0.1,13676,0.00043007018089926796,0.00014624159110851126
+3,Градиентный бустинг,30,42,20000,microsoft-update,Software updates,1,0.1,0.2,21,0.12120824589724635,0.047619047619047616
+3,Градиентный бустинг,30,42,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,7,0.3888888888888889,0.14285714285714285
+3,Градиентный бустинг,30,42,20000,microsoft-update,Software updates,8,0.8,0.9,7,0.8610267355818882,0.42857142857142855
+3,Градиентный бустинг,30,42,20000,microsoft-update,Software updates,9,0.9,1.0,574,0.998930947101679,1.0
+1,Random Forest,5,43,20000,microsoft-update,Software updates,0,0.0,0.1,13827,0.0001722279126952491,0.0007955449482895784
+1,Random Forest,5,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,12,0.5,0.4166666666666667
+1,Random Forest,5,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,19,0.7692307692307694,0.7368421052631579
+1,Random Forest,5,43,20000,microsoft-update,Software updates,8,0.8,0.9,23,0.8175465838509316,0.9565217391304348
+1,Random Forest,5,43,20000,microsoft-update,Software updates,9,0.9,1.0,404,0.995537912117968,0.9975247524752475
+1,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,0,0.0,0.1,13827,0.0003678021283506278,0.000940189484342229
+1,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,9,0.2222222222222222,0.3333333333333333
+1,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,4,0.4,0.5,1,0.4064399316855882,1.0
+1,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,10,0.5307302779740299,0.6
+1,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,7,0.6622370462632371,0.42857142857142855
+1,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.7176806275572906,0.0
+1,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,9,0.9,1.0,430,0.9949551832452931,0.9976744186046511
+2,Random Forest,5,43,20000,microsoft-update,Software updates,0,0.0,0.1,27304,0.0005122668582458568,3.66246703779666e-05
+2,Random Forest,5,43,20000,microsoft-update,Software updates,1,0.1,0.2,2,0.14285714285714285,0.0
+2,Random Forest,5,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,44,0.2631578947368421,0.18181818181818182
+2,Random Forest,5,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,19,0.6591750526359071,0.631578947368421
+2,Random Forest,5,43,20000,microsoft-update,Software updates,8,0.8,0.9,36,0.8352564102564101,0.9722222222222222
+2,Random Forest,5,43,20000,microsoft-update,Software updates,9,0.9,1.0,1165,0.995645603195616,0.9982832618025751
+2,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,0,0.0,0.1,27244,0.00032294906150678957,3.670532961385993e-05
+2,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,1,0.1,0.2,64,0.13004570735503596,0.03125
+2,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,34,0.27272727272727276,0.08823529411764706
+2,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,2,0.39686044401814424,0.0
+2,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,4,0.4,0.5,2,0.4625664745144775,0.5
+2,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,7,0.512987012987013,0.42857142857142855
+2,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,8,0.6691074450158243,0.75
+2,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.741481663317478,1.0
+2,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,8,0.8,0.9,22,0.8000000000000003,0.8636363636363636
+2,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,9,0.9,1.0,1186,0.9940902243947576,0.9974704890387859
+3,Random Forest,5,43,20000,microsoft-update,Software updates,0,0.0,0.1,13666,0.0002216552062176574,0.0
+3,Random Forest,5,43,20000,microsoft-update,Software updates,1,0.1,0.2,5,0.125,0.0
+3,Random Forest,5,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,23,0.23234060247096278,0.043478260869565216
+3,Random Forest,5,43,20000,microsoft-update,Software updates,4,0.4,0.5,9,0.4375,0.2222222222222222
+3,Random Forest,5,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6601260991341251,0.0
+3,Random Forest,5,43,20000,microsoft-update,Software updates,8,0.8,0.9,10,0.8461538461538461,0.8
+3,Random Forest,5,43,20000,microsoft-update,Software updates,9,0.9,1.0,571,0.9981725424503161,0.9982486865148862
+3,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,0,0.0,0.1,13662,0.000328389982792018,7.319572536963841e-05
+3,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,1,0.1,0.2,30,0.125,0.03333333333333333
+3,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,14,0.25583720125823767,0.14285714285714285
+3,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6666666666666666,0.0
+3,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,8,0.8,0.9,1,0.8227556987757674,1.0
+3,Градиентный бустинг,5,43,20000,microsoft-update,Software updates,9,0.9,1.0,577,0.9994057935132459,0.9982668977469671
+1,Random Forest,10,43,5000,microsoft-update,Software updates,0,0.0,0.1,13815,0.0003682584339078139,0.0013753166847629388
+1,Random Forest,10,43,5000,microsoft-update,Software updates,1,0.1,0.2,29,0.13731527093596058,0.20689655172413793
+1,Random Forest,10,43,5000,microsoft-update,Software updates,2,0.2,0.30000000000000004,6,0.19999999999999998,0.5
+1,Random Forest,10,43,5000,microsoft-update,Software updates,3,0.30000000000000004,0.4,2,0.32500000000000007,0.0
+1,Random Forest,10,43,5000,microsoft-update,Software updates,5,0.5,0.6000000000000001,5,0.6,0.6
+1,Random Forest,10,43,5000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6999999999999992,0.0
+1,Random Forest,10,43,5000,microsoft-update,Software updates,8,0.8,0.9,20,0.8000000000000002,0.85
+1,Random Forest,10,43,5000,microsoft-update,Software updates,9,0.9,1.0,407,1.0,1.0
+1,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,0,0.0,0.1,13784,0.000141382212744525,0.0008705745792222867
+1,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,1,0.1,0.2,36,0.1428571428571429,0.1388888888888889
+1,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,2,0.2,0.30000000000000004,12,0.21468497645331872,0.08333333333333333
+1,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,3,0.30000000000000004,0.4,28,0.375,0.6428571428571429
+1,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,4,0.4,0.5,2,0.42872955434375026,1.0
+1,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,4,0.6666666666666666,0.75
+1,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,7,0.7000000000000001,0.8,17,0.7781809059810278,0.8235294117647058
+1,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,8,0.8,0.9,22,0.8823529411764707,0.9090909090909091
+1,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,9,0.9,1.0,380,1.0,1.0
+2,Random Forest,10,43,5000,microsoft-update,Software updates,0,0.0,0.1,27176,0.0006321270047225802,7.359434795407713e-05
+2,Random Forest,10,43,5000,microsoft-update,Software updates,1,0.1,0.2,139,0.11453378987436848,0.1079136690647482
+2,Random Forest,10,43,5000,microsoft-update,Software updates,2,0.2,0.30000000000000004,43,0.23611111111111108,0.13953488372093023
+2,Random Forest,10,43,5000,microsoft-update,Software updates,3,0.30000000000000004,0.4,4,0.375,0.0
+2,Random Forest,10,43,5000,microsoft-update,Software updates,5,0.5,0.6000000000000001,14,0.5199999999999998,0.35714285714285715
+2,Random Forest,10,43,5000,microsoft-update,Software updates,9,0.9,1.0,1194,1.0,0.9974874371859297
+2,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,0,0.0,0.1,27209,0.0004295718402902605,0.00033077290602374215
+2,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,1,0.1,0.2,22,0.14999999999999997,0.13636363636363635
+2,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,2,0.2,0.30000000000000004,138,0.23591237504124163,0.07971014492753623
+2,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,8,0.8,0.9,37,0.8467585232291115,0.8648648648648649
+2,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,9,0.9,1.0,1164,1.0,1.0
+3,Random Forest,10,43,5000,microsoft-update,Software updates,0,0.0,0.1,13604,0.0007257478705343174,0.0
+3,Random Forest,10,43,5000,microsoft-update,Software updates,1,0.1,0.2,98,0.15322128851540617,0.030612244897959183
+3,Random Forest,10,43,5000,microsoft-update,Software updates,2,0.2,0.30000000000000004,5,0.29411764705882354,0.4
+3,Random Forest,10,43,5000,microsoft-update,Software updates,9,0.9,1.0,578,1.0,0.9965397923875432
+3,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,0,0.0,0.1,13663,0.0009715033315877263,0.00014638073629510357
+3,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,2,0.2,0.30000000000000004,18,0.22727272727272727,0.2222222222222222
+3,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,4,0.4,0.5,25,0.46428571428571425,0.0
+3,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,5,0.5,0.6000000000000001,7,0.5571428571428572,0.5714285714285714
+3,Градиентный бустинг,10,43,5000,microsoft-update,Software updates,9,0.9,1.0,572,0.9991658074167575,0.9982517482517482
+1,Random Forest,10,43,10000,microsoft-update,Software updates,0,0.0,0.1,13804,0.00010369167859750299,0.0007968704723268617
+1,Random Forest,10,43,10000,microsoft-update,Software updates,1,0.1,0.2,37,0.13513513513513514,0.32432432432432434
+1,Random Forest,10,43,10000,microsoft-update,Software updates,4,0.4,0.5,8,0.4,0.25
+1,Random Forest,10,43,10000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,12,0.7000000000000001,0.5
+1,Random Forest,10,43,10000,microsoft-update,Software updates,9,0.9,1.0,424,0.9977157276685579,1.0
+1,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,0,0.0,0.1,13819,0.000205855360608603,0.0007236413633403285
+1,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,1,0.1,0.2,22,0.18181818181818177,0.36363636363636365
+1,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,4,0.4,0.5,2,0.4552133013115241,1.0
+1,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,5,0.5,0.6000000000000001,5,0.5,0.8
+1,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6103879818931958,0.0
+1,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,8,0.8,0.9,12,0.8337771478522837,0.75
+1,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,9,0.9,1.0,424,0.9954937143173638,0.9952830188679245
+2,Random Forest,10,43,10000,microsoft-update,Software updates,0,0.0,0.1,27311,0.0008469657060226703,0.0001464611328768628
+2,Random Forest,10,43,10000,microsoft-update,Software updates,1,0.1,0.2,30,0.13623188405797101,0.0
+2,Random Forest,10,43,10000,microsoft-update,Software updates,5,0.5,0.6000000000000001,19,0.5882352941176471,0.42105263157894735
+2,Random Forest,10,43,10000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6691176470588229,1.0
+2,Random Forest,10,43,10000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.75,0.0
+2,Random Forest,10,43,10000,microsoft-update,Software updates,8,0.8,0.9,8,0.8421052631578947,0.875
+2,Random Forest,10,43,10000,microsoft-update,Software updates,9,0.9,1.0,1200,1.0,0.9991666666666666
+2,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,0,0.0,0.1,27270,0.0004324976848218328,7.334066740007334e-05
+2,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,1,0.1,0.2,7,0.16095520709282482,0.0
+2,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,2,0.2,0.30000000000000004,49,0.24390243902439024,0.02040816326530612
+2,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,3,0.30000000000000004,0.4,17,0.3939393939393939,0.11764705882352941
+2,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,4,0.4,0.5,13,0.42307692307692313,0.38461538461538464
+2,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,14,0.6832298136645961,0.6428571428571429
+2,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,7,0.7000000000000001,0.8,3,0.7432459479527992,1.0
+2,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,9,0.9,1.0,1197,1.0,1.0
+3,Random Forest,10,43,10000,microsoft-update,Software updates,0,0.0,0.1,13645,0.00037545465507469696,0.0
+3,Random Forest,10,43,10000,microsoft-update,Software updates,1,0.1,0.2,16,0.15151515151515152,0.0625
+3,Random Forest,10,43,10000,microsoft-update,Software updates,2,0.2,0.30000000000000004,4,0.2,0.0
+3,Random Forest,10,43,10000,microsoft-update,Software updates,3,0.30000000000000004,0.4,41,0.32138351555929345,0.07317073170731707
+3,Random Forest,10,43,10000,microsoft-update,Software updates,9,0.9,1.0,579,0.9999018684251844,0.9965457685664939
+3,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,0,0.0,0.1,13664,0.00048541739841894105,7.318501170960187e-05
+3,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,1,0.1,0.2,17,0.17391304347826086,0.058823529411764705
+3,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,3,0.30000000000000004,0.4,22,0.3822843822843824,0.09090909090909091
+3,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,4,0.4,0.5,1,0.4288217204838675,0.0
+3,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,5,0.5,0.6000000000000001,6,0.5,0.3333333333333333
+3,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.75,1.0
+3,Градиентный бустинг,10,43,10000,microsoft-update,Software updates,9,0.9,1.0,574,0.9999407254806829,1.0
+1,Random Forest,10,43,20000,microsoft-update,Software updates,0,0.0,0.1,13816,9.869979470442702e-05,0.000506658946149392
+1,Random Forest,10,43,20000,microsoft-update,Software updates,1,0.1,0.2,16,0.1875,0.4375
+1,Random Forest,10,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,25,0.6,0.6
+1,Random Forest,10,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6146916090050688,1.0
+1,Random Forest,10,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,8,0.7482655864979508,0.75
+1,Random Forest,10,43,20000,microsoft-update,Software updates,9,0.9,1.0,419,0.9997978647862067,1.0
+1,SVM (RBF),10,43,20000,microsoft-update,Software updates,0,0.0,0.1,13754,0.0011634193526782204,0.0016722408026755853
+1,SVM (RBF),10,43,20000,microsoft-update,Software updates,1,0.1,0.2,83,0.15030815761892646,0.14457831325301204
+1,SVM (RBF),10,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,20,0.3614035087719298,0.45
+1,SVM (RBF),10,43,20000,microsoft-update,Software updates,4,0.4,0.5,4,0.4461728924237155,0.5
+1,SVM (RBF),10,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,10,0.5159395019294764,0.6
+1,SVM (RBF),10,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,15,0.6204054634338614,0.6666666666666666
+1,SVM (RBF),10,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,6,0.7384915838757653,1.0
+1,SVM (RBF),10,43,20000,microsoft-update,Software updates,9,0.9,1.0,393,0.9938059157443846,0.9847328244274809
+1,k-NN,10,43,20000,microsoft-update,Software updates,0,0.0,0.1,13810,0.0019213171100917583,0.0027516292541636496
+1,k-NN,10,43,20000,microsoft-update,Software updates,1,0.1,0.2,9,0.125,0.1111111111111111
+1,k-NN,10,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,20,0.21052631578947362,0.25
+1,k-NN,10,43,20000,microsoft-update,Software updates,4,0.4,0.5,46,0.48936170212765956,0.5869565217391305
+1,k-NN,10,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,18,0.6666666666666665,0.7777777777777778
+1,k-NN,10,43,20000,microsoft-update,Software updates,8,0.8,0.9,20,0.8421052631578945,0.6
+1,k-NN,10,43,20000,microsoft-update,Software updates,9,0.9,1.0,362,0.9938650306748469,0.988950276243094
+1,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,0,0.0,0.1,13796,5.949222361417311e-05,0.0006523630037692085
+1,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,1,0.1,0.2,34,0.1474579037327366,0.23529411764705882
+1,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,1,0.2950989953615689,0.0
+1,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,17,0.3333333333333333,0.4117647058823529
+1,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,8,0.8,0.9,6,0.875,0.6666666666666666
+1,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,9,0.9,1.0,431,0.9974551586254863,0.9907192575406032
+1,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,0,0.0,0.1,13750,0.0008678419063297076,0.0017454545454545455
+1,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,1,0.1,0.2,100,0.12310551695174703,0.16
+1,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,1,0.29536211592297235,0.0
+1,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,33,0.6460479829565908,0.6363636363636364
+1,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,5,0.7386884393218793,0.4
+1,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,8,0.8,0.9,6,0.8290321806847093,0.6666666666666666
+1,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,9,0.9,1.0,390,0.9981416615148646,0.9948717948717949
+1,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,0,0.0,0.1,13729,0.0021985222755184163,0.003350571782358511
+1,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,1,0.1,0.2,50,0.15325375725073248,0.16
+1,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,25,0.2916666666666667,0.08
+1,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,4,0.360883149616999,0.5
+1,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,120,0.5256818181818181,0.5333333333333333
+1,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,8,0.6755094357447459,0.625
+1,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,11,0.728929456818219,0.8181818181818182
+1,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,8,0.8,0.9,41,0.8596491228070176,0.975609756097561
+1,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,9,0.9,1.0,297,0.9566576822442681,0.9393939393939394
+1,Дерево решений,10,43,20000,microsoft-update,Software updates,0,0.0,0.1,13816,0.0008244395042824134,0.001519976838448176
+1,Дерево решений,10,43,20000,microsoft-update,Software updates,4,0.4,0.5,28,0.47058823529411764,0.42857142857142855
+1,Дерево решений,10,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,43,0.5380549682875265,0.6744186046511628
+1,Дерево решений,10,43,20000,microsoft-update,Software updates,9,0.9,1.0,398,0.9837837837837835,0.9874371859296482
+2,Random Forest,10,43,20000,microsoft-update,Software updates,0,0.0,0.1,27313,0.0005156266835119568,7.322520411525647e-05
+2,Random Forest,10,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,29,0.2483005808923495,0.10344827586206896
+2,Random Forest,10,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,12,0.35294117647058826,0.25
+2,Random Forest,10,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,1,0.5,1.0
+2,Random Forest,10,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,7,0.6521739130434784,0.42857142857142855
+2,Random Forest,10,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,5,0.7692307692307693,1.0
+2,Random Forest,10,43,20000,microsoft-update,Software updates,9,0.9,1.0,1203,0.9999360572926658,0.999168744804655
+2,SVM (RBF),10,43,20000,microsoft-update,Software updates,0,0.0,0.1,27234,0.0017594394688312761,0.0006609385327164573
+2,SVM (RBF),10,43,20000,microsoft-update,Software updates,1,0.1,0.2,84,0.18518518518518515,0.17857142857142858
+2,SVM (RBF),10,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,67,0.2814360871197414,0.26865671641791045
+2,SVM (RBF),10,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,3,0.3194907519338064,0.6666666666666666
+2,SVM (RBF),10,43,20000,microsoft-update,Software updates,4,0.4,0.5,56,0.4502454980638499,0.7678571428571429
+2,SVM (RBF),10,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,1,0.5959781383906548,1.0
+2,SVM (RBF),10,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,3,0.6708140304151208,0.3333333333333333
+2,SVM (RBF),10,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,9,0.7377749451249976,0.8888888888888888
+2,SVM (RBF),10,43,20000,microsoft-update,Software updates,9,0.9,1.0,1113,1.0,1.0
+2,k-NN,10,43,20000,microsoft-update,Software updates,0,0.0,0.1,27255,0.0023495480639035573,0.0010640249495505413
+2,k-NN,10,43,20000,microsoft-update,Software updates,1,0.1,0.2,103,0.1520130355081812,0.30097087378640774
+2,k-NN,10,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,74,0.3879981676591846,0.47297297297297297
+2,k-NN,10,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,22,0.5,0.8636363636363636
+2,k-NN,10,43,20000,microsoft-update,Software updates,8,0.8,0.9,35,0.823529411764706,0.8285714285714286
+2,k-NN,10,43,20000,microsoft-update,Software updates,9,0.9,1.0,1081,0.9949094447979553,0.9953746530989824
+2,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,0,0.0,0.1,27242,0.00021210677464217153,0.00011012407312238455
+2,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,1,0.1,0.2,2,0.11163187850815634,0.0
+2,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,26,0.21794871794871795,0.038461538461538464
+2,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,83,0.3469475244398217,0.07228915662650602
+2,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,4,0.4,0.5,10,0.4603178990452516,0.3
+2,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,6,0.5416666666666667,1.0
+2,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,8,0.8,0.9,21,0.8076923076923078,0.9523809523809523
+2,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,9,0.9,1.0,1180,1.0,1.0
+2,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,0,0.0,0.1,27322,0.0019827364510043195,0.0005856086670082717
+2,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,1,0.1,0.2,7,0.11764705882352942,0.2857142857142857
+2,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,25,0.21951219512195125,0.2
+2,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,4,0.4,0.5,33,0.4281737176662236,0.5454545454545454
+2,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,1,0.6,1.0
+2,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,4,0.6363636363636364,1.0
+2,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,8,0.8,0.9,24,0.8695652173913043,1.0
+2,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,9,0.9,1.0,1154,0.9991074814298282,0.9956672443674177
+2,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,0,0.0,0.1,27125,0.0031041654612203786,0.0014377880184331796
+2,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,1,0.1,0.2,108,0.11272141706924318,0.1574074074074074
+2,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,93,0.3307827576261989,0.3010752688172043
+2,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,213,0.557736648660688,0.6666666666666666
+2,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,95,0.7395792979022212,0.8421052631578947
+2,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,8,0.8,0.9,4,0.8460490161208547,1.0
+2,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,9,0.9,1.0,932,0.9543481160332804,0.9753218884120172
+2,Дерево решений,10,43,20000,microsoft-update,Software updates,0,0.0,0.1,27296,0.0012209775742438804,0.0003297186400937866
+2,Дерево решений,10,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,32,0.2,0.15625
+2,Дерево решений,10,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,21,0.5714285714285714,0.5714285714285714
+2,Дерево решений,10,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,39,0.652014652014652,0.5897435897435898
+2,Дерево решений,10,43,20000,microsoft-update,Software updates,9,0.9,1.0,1182,0.9833003535508389,0.9898477157360406
+3,Random Forest,10,43,20000,microsoft-update,Software updates,0,0.0,0.1,13679,0.00023089965115125717,0.0
+3,Random Forest,10,43,20000,microsoft-update,Software updates,1,0.1,0.2,4,0.14285714285714285,0.0
+3,Random Forest,10,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,12,0.24305555555555555,0.08333333333333333
+3,Random Forest,10,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,4,0.32638888888888884,0.0
+3,Random Forest,10,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,6,0.5,0.3333333333333333
+3,Random Forest,10,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6666666666666666,1.0
+3,Random Forest,10,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.75,0.0
+3,Random Forest,10,43,20000,microsoft-update,Software updates,9,0.9,1.0,578,1.0,0.9982698961937716
+3,SVM (RBF),10,43,20000,microsoft-update,Software updates,0,0.0,0.1,13621,0.0016284716921913327,0.0002202481462447691
+3,SVM (RBF),10,43,20000,microsoft-update,Software updates,1,0.1,0.2,49,0.14954939219984373,0.04081632653061224
+3,SVM (RBF),10,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,1,0.2561728109232967,0.0
+3,SVM (RBF),10,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,16,0.37298027262229616,0.1875
+3,SVM (RBF),10,43,20000,microsoft-update,Software updates,4,0.4,0.5,29,0.405880844195079,0.3793103448275862
+3,SVM (RBF),10,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,1,0.5826644377160101,1.0
+3,SVM (RBF),10,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,2,0.6666666666666666,0.0
+3,SVM (RBF),10,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,8,0.7141106851182786,0.75
+3,SVM (RBF),10,43,20000,microsoft-update,Software updates,9,0.9,1.0,558,0.990660458697181,0.9946236559139785
+3,k-NN,10,43,20000,microsoft-update,Software updates,0,0.0,0.1,13517,0.0009560229445506693,0.00022194273877339647
+3,k-NN,10,43,20000,microsoft-update,Software updates,1,0.1,0.2,178,0.14455502324364877,0.07303370786516854
+3,k-NN,10,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,49,0.527891156462585,0.5510204081632653
+3,k-NN,10,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,18,0.6999999999999998,0.8888888888888888
+3,k-NN,10,43,20000,microsoft-update,Software updates,9,0.9,1.0,523,0.9862258953168046,0.9980879541108987
+3,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,0,0.0,0.1,13687,0.0009686065921765836,0.0002922481186527362
+3,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,7,0.29411764705882354,0.0
+3,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,7,0.3428635966183086,0.14285714285714285
+3,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,12,0.574074074074074,0.4166666666666667
+3,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6134441766885995,1.0
+3,Градиентный бустинг,10,43,20000,microsoft-update,Software updates,9,0.9,1.0,571,1.0,0.9982486865148862
+3,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,0,0.0,0.1,13670,0.0031280889488547814,0.0006583760058522311
+3,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,1,0.1,0.2,32,0.11773563701202477,0.28125
+3,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,3,0.25,0.3333333333333333
+3,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,4,0.4,0.5,10,0.47058823529411764,0.2
+3,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,2,0.5408951597836087,1.0
+3,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6297360237126136,1.0
+3,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,15,0.7307692307692305,0.5333333333333333
+3,Нейронная сеть (MLP),10,43,20000,microsoft-update,Software updates,9,0.9,1.0,552,0.9963647106032784,0.9945652173913043
+3,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,0,0.0,0.1,13640,0.0035890823042184408,0.00124633431085044
+3,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,1,0.1,0.2,9,0.17328962496873623,0.2222222222222222
+3,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,11,0.21302520072683412,0.2727272727272727
+3,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,18,0.3899050012982548,0.1111111111111111
+3,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,4,0.4,0.5,3,0.46049058884624233,0.0
+3,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,2,0.5931198683322059,0.0
+3,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,23,0.6421918992684732,0.4782608695652174
+3,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,70,0.7155254802419441,0.6857142857142857
+3,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,8,0.8,0.9,32,0.8380681818181819,0.9375
+3,Логистическая регрессия,10,43,20000,microsoft-update,Software updates,9,0.9,1.0,477,0.9719064780864576,0.9811320754716981
+3,Дерево решений,10,43,20000,microsoft-update,Software updates,0,0.0,0.1,13694,0.0013871848044331341,0.0002920987293705272
+3,Дерево решений,10,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,5,0.5833333333333334,0.2
+3,Дерево решений,10,43,20000,microsoft-update,Software updates,8,0.8,0.9,16,0.8421052631578947,0.8125
+3,Дерево решений,10,43,20000,microsoft-update,Software updates,9,0.9,1.0,570,0.9809523809523809,0.987719298245614
+1,Random Forest,20,43,20000,microsoft-update,Software updates,0,0.0,0.1,13828,9.340950727991514e-05,0.0005785363031530228
+1,Random Forest,20,43,20000,microsoft-update,Software updates,1,0.1,0.2,9,0.1470899470899471,0.5555555555555556
+1,Random Forest,20,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,1,0.257142857142857,1.0
+1,Random Forest,20,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,1,0.3714285714285716,0.0
+1,Random Forest,20,43,20000,microsoft-update,Software updates,4,0.4,0.5,1,0.42857142857142866,1.0
+1,Random Forest,20,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,6,0.6572089947089946,0.8333333333333334
+1,Random Forest,20,43,20000,microsoft-update,Software updates,9,0.9,1.0,439,0.9969533029612757,0.9908883826879271
+1,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,0,0.0,0.1,13826,0.00023070382354855115,0.0008679299869810502
+1,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,1,0.1,0.2,19,0.1416059940651074,0.5263157894736842
+1,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,4,0.6,0.75
+1,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,9,0.9,1.0,436,0.9970693170234455,0.9862385321100917
+2,Random Forest,20,43,20000,microsoft-update,Software updates,0,0.0,0.1,27262,0.00029311015628712855,3.668109456386178e-05
+2,Random Forest,20,43,20000,microsoft-update,Software updates,1,0.1,0.2,81,0.12820296932446465,0.04938271604938271
+2,Random Forest,20,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,1,0.25,1.0
+2,Random Forest,20,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,9,0.3333333333333333,0.2222222222222222
+2,Random Forest,20,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,3,0.5,0.6666666666666666
+2,Random Forest,20,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,6,0.75,0.3333333333333333
+2,Random Forest,20,43,20000,microsoft-update,Software updates,9,0.9,1.0,1208,0.9997821540606483,0.9991721854304636
+2,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,0,0.0,0.1,27258,0.00036636895999755384,0.00011005943209333039
+2,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,1,0.1,0.2,1,0.1845904328847045,0.0
+2,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,80,0.2828282828282828,0.025
+2,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,5,0.3294549345053416,0.4
+2,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,4,0.4,0.5,2,0.4323943193181339,0.0
+2,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,38,0.5700024869694521,0.6842105263157895
+2,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,8,0.8,0.9,21,0.8947368421052632,1.0
+2,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,9,0.9,1.0,1165,1.0,1.0
+3,Random Forest,20,43,20000,microsoft-update,Software updates,0,0.0,0.1,13663,0.00010772635008271903,0.0
+3,Random Forest,20,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,31,0.21875,0.0
+3,Random Forest,20,43,20000,microsoft-update,Software updates,4,0.4,0.5,6,0.42857142857142855,0.0
+3,Random Forest,20,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,7,0.5676691729323309,0.5714285714285714
+3,Random Forest,20,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.625730994152047,1.0
+3,Random Forest,20,43,20000,microsoft-update,Software updates,9,0.9,1.0,577,1.0,0.9982668977469671
+3,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,0,0.0,0.1,13656,0.00043451835572339177,7.322788517867604e-05
+3,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,1,0.1,0.2,31,0.15469268898453445,0.0
+3,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,11,0.33333333333333337,0.09090909090909091
+3,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,1,0.5096252747163624,0.0
+3,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,2,0.6666666666666666,1.0
+3,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,10,0.7387757676808364,0.4
+3,Градиентный бустинг,20,43,20000,microsoft-update,Software updates,9,0.9,1.0,574,0.9977094425162689,0.9982578397212544
+1,Random Forest,30,43,20000,microsoft-update,Software updates,0,0.0,0.1,13824,0.00011837121212121211,0.0005787037037037037
+1,Random Forest,30,43,20000,microsoft-update,Software updates,1,0.1,0.2,11,0.11111111111111112,0.36363636363636365
+1,Random Forest,30,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,2,0.3560606060606061,0.5
+1,Random Forest,30,43,20000,microsoft-update,Software updates,4,0.4,0.5,3,0.40909090909090917,1.0
+1,Random Forest,30,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,1,0.5,1.0
+1,Random Forest,30,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6333333333333341,0.0
+1,Random Forest,30,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.766666666666667,1.0
+1,Random Forest,30,43,20000,microsoft-update,Software updates,9,0.9,1.0,442,0.9960030165912519,0.9886877828054299
+1,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,0,0.0,0.1,13820,0.00024135066385726965,0.0007959479015918958
+1,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,1,0.1,0.2,12,0.16666666666666666,0.25
+1,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,10,0.24559792426765595,0.5
+1,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,12,0.36239701177310457,0.6666666666666666
+1,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,9,0.9,1.0,431,0.9967517401392111,0.9930394431554525
+2,Random Forest,30,43,20000,microsoft-update,Software updates,0,0.0,0.1,27293,0.0003864990820319754,3.6639431356025354e-05
+2,Random Forest,30,43,20000,microsoft-update,Software updates,1,0.1,0.2,54,0.14765432098765433,0.09259259259259259
+2,Random Forest,30,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,1,0.3333333333333333,1.0
+2,Random Forest,30,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,1,0.5,0.0
+2,Random Forest,30,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,12,0.6818181818181818,0.3333333333333333
+2,Random Forest,30,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.75,1.0
+2,Random Forest,30,43,20000,microsoft-update,Software updates,9,0.9,1.0,1208,0.999641937348891,0.9991721854304636
+2,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,0,0.0,0.1,27220,0.0003242526343729318,7.347538574577516e-05
+2,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,1,0.1,0.2,53,0.15895600414023472,0.05660377358490566
+2,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,71,0.23490945674044264,0.014084507042253521
+2,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,1,0.3333333333333333,0.0
+2,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,26,0.5376024922076053,0.6153846153846154
+2,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,31,0.7869607262732675,0.9354838709677419
+2,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,9,0.9,1.0,1168,0.9994744878848911,1.0
+3,Random Forest,30,43,20000,microsoft-update,Software updates,0,0.0,0.1,13683,0.00017342679095440542,0.0
+3,Random Forest,30,43,20000,microsoft-update,Software updates,4,0.4,0.5,18,0.41891339869281047,0.05555555555555555
+3,Random Forest,30,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,3,0.5,0.3333333333333333
+3,Random Forest,30,43,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,4,0.6363636363636364,0.75
+3,Random Forest,30,43,20000,microsoft-update,Software updates,9,0.9,1.0,577,1.0,0.9982668977469671
+3,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,0,0.0,0.1,13662,0.0004350677405843298,7.319572536963841e-05
+3,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,1,0.1,0.2,24,0.15384615384615385,0.0
+3,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,12,0.3636363636363636,0.08333333333333333
+3,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,3,0.513868487562242,0.3333333333333333
+3,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,6,0.75,0.5
+3,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,8,0.8,0.9,9,0.8571428571428571,0.6666666666666666
+3,Градиентный бустинг,30,43,20000,microsoft-update,Software updates,9,0.9,1.0,569,0.9992970123022847,1.0
+1,Random Forest,5,44,20000,microsoft-update,Software updates,0,0.0,0.1,13806,0.0,0.000651890482398957
+1,Random Forest,5,44,20000,microsoft-update,Software updates,1,0.1,0.2,26,0.13333333333333333,0.07692307692307693
+1,Random Forest,5,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,5,0.22999999999999998,0.8
+1,Random Forest,5,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,1,0.3928571428571429,0.0
+1,Random Forest,5,44,20000,microsoft-update,Software updates,4,0.4,0.5,2,0.4357142857142856,0.5
+1,Random Forest,5,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,5,0.7620689655172415,0.6
+1,Random Forest,5,44,20000,microsoft-update,Software updates,9,0.9,1.0,440,0.9864927435272266,0.990909090909091
+1,Градиентный бустинг,5,44,20000,microsoft-update,Software updates,0,0.0,0.1,13835,0.00013974219973497172,0.0010119262739428985
+1,Градиентный бустинг,5,44,20000,microsoft-update,Software updates,1,0.1,0.2,8,0.16666666666666666,0.75
+1,Градиентный бустинг,5,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,3,0.5,0.6666666666666666
+1,Градиентный бустинг,5,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,4,0.75,0.25
+1,Градиентный бустинг,5,44,20000,microsoft-update,Software updates,9,0.9,1.0,435,0.9905120160429907,0.993103448275862
+2,Random Forest,5,44,20000,microsoft-update,Software updates,0,0.0,0.1,27304,0.00028833359771082896,3.66246703779666e-05
+2,Random Forest,5,44,20000,microsoft-update,Software updates,4,0.4,0.5,40,0.40909090909090906,0.125
+2,Random Forest,5,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,19,0.5340077366517457,0.631578947368421
+2,Random Forest,5,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,12,0.6629217701833255,0.9166666666666666
+2,Random Forest,5,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,4,0.75,1.0
+2,Random Forest,5,44,20000,microsoft-update,Software updates,8,0.8,0.9,23,0.8154666540002673,0.9130434782608695
+2,Random Forest,5,44,20000,microsoft-update,Software updates,9,0.9,1.0,1168,0.9969160492222013,0.997431506849315
+2,Градиентный бустинг,5,44,20000,microsoft-update,Software updates,0,0.0,0.1,27327,0.00033787401693884475,0.000146375379661141
+2,Градиентный бустинг,5,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,24,0.23636363636363636,0.16666666666666666
+2,Градиентный бустинг,5,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,3,0.3636363636363636,0.3333333333333333
+2,Градиентный бустинг,5,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,1,0.5358065512068869,1.0
+2,Градиентный бустинг,5,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.7569642928869349,0.0
+2,Градиентный бустинг,5,44,20000,microsoft-update,Software updates,9,0.9,1.0,1214,0.9942630430656098,0.9958813838550247
+3,Random Forest,5,44,20000,microsoft-update,Software updates,0,0.0,0.1,13688,0.000565724948005792,0.0
+3,Random Forest,5,44,20000,microsoft-update,Software updates,1,0.1,0.2,5,0.15627445896320988,0.0
+3,Random Forest,5,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,1,0.3415691423372068,0.0
+3,Random Forest,5,44,20000,microsoft-update,Software updates,4,0.4,0.5,3,0.42857142857142855,0.3333333333333333
+3,Random Forest,5,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,6,0.5874545588687589,0.16666666666666666
+3,Random Forest,5,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6922920355192719,1.0
+3,Random Forest,5,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.7577340243433673,0.0
+3,Random Forest,5,44,20000,microsoft-update,Software updates,8,0.8,0.9,7,0.8288079499395814,0.8571428571428571
+3,Random Forest,5,44,20000,microsoft-update,Software updates,9,0.9,1.0,573,0.9972424763630822,0.9982547993019197
+3,Градиентный бустинг,5,44,20000,microsoft-update,Software updates,0,0.0,0.1,13674,0.0003114073944444295,0.0
+3,Градиентный бустинг,5,44,20000,microsoft-update,Software updates,1,0.1,0.2,16,0.10504366721695195,0.0
+3,Градиентный бустинг,5,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,4,0.375,0.0
+3,Градиентный бустинг,5,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,11,0.75,0.09090909090909091
+3,Градиентный бустинг,5,44,20000,microsoft-update,Software updates,8,0.8,0.9,1,0.875,1.0
+3,Градиентный бустинг,5,44,20000,microsoft-update,Software updates,9,0.9,1.0,579,0.9963062282431249,1.0
+1,Random Forest,10,44,5000,microsoft-update,Software updates,0,0.0,0.1,13811,0.0002450505988249819,0.0010136847440446021
+1,Random Forest,10,44,5000,microsoft-update,Software updates,1,0.1,0.2,6,0.14285714285714282,0.5
+1,Random Forest,10,44,5000,microsoft-update,Software updates,2,0.2,0.30000000000000004,22,0.23776223776223776,0.18181818181818182
+1,Random Forest,10,44,5000,microsoft-update,Software updates,3,0.30000000000000004,0.4,10,0.30769230769230765,0.4
+1,Random Forest,10,44,5000,microsoft-update,Software updates,7,0.7000000000000001,0.8,8,0.759090909090909,0.625
+1,Random Forest,10,44,5000,microsoft-update,Software updates,8,0.8,0.9,14,0.8000000000000002,0.7857142857142857
+1,Random Forest,10,44,5000,microsoft-update,Software updates,9,0.9,1.0,414,1.0,1.0
+1,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,0,0.0,0.1,13806,0.0001475039494287575,0.0009416195856873823
+1,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,1,0.1,0.2,25,0.13793103448275862,0.08
+1,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,5,0.5,0.6000000000000001,17,0.5,0.29411764705882354
+1,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,8,0.8,0.9,16,0.875,0.9375
+1,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,9,0.9,1.0,421,0.9943832777077962,0.997624703087886
+2,Random Forest,10,44,5000,microsoft-update,Software updates,0,0.0,0.1,27268,0.0006683114302665655,0.00014669209329617132
+2,Random Forest,10,44,5000,microsoft-update,Software updates,1,0.1,0.2,27,0.14636752136752137,0.1111111111111111
+2,Random Forest,10,44,5000,microsoft-update,Software updates,2,0.2,0.30000000000000004,23,0.2202898550724638,0.043478260869565216
+2,Random Forest,10,44,5000,microsoft-update,Software updates,3,0.30000000000000004,0.4,34,0.345188075230092,0.14705882352941177
+2,Random Forest,10,44,5000,microsoft-update,Software updates,4,0.4,0.5,1,0.46173469387755106,0.0
+2,Random Forest,10,44,5000,microsoft-update,Software updates,5,0.5,0.6000000000000001,15,0.576190476190476,0.4666666666666667
+2,Random Forest,10,44,5000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6636363636363641,0.0
+2,Random Forest,10,44,5000,microsoft-update,Software updates,7,0.7000000000000001,0.8,4,0.7272727272727273,0.75
+2,Random Forest,10,44,5000,microsoft-update,Software updates,8,0.8,0.9,6,0.8666666666666666,1.0
+2,Random Forest,10,44,5000,microsoft-update,Software updates,9,0.9,1.0,1191,1.0,0.9991603694374476
+2,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,0,0.0,0.1,27253,0.00036888528651823774,0.00033023887278464756
+2,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,1,0.1,0.2,80,0.11946126529236892,0.0125
+2,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,2,0.2,0.30000000000000004,8,0.2413793103448276,0.25
+2,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,3,0.30000000000000004,0.4,16,0.38235294117647056,0.0
+2,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,5,0.5,0.6000000000000001,3,0.6,0.3333333333333333
+2,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,7,0.7000000000000001,0.8,6,0.7142857142857143,0.6666666666666666
+2,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,8,0.8,0.9,20,0.8755555555555556,0.9
+2,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,9,0.9,1.0,1184,0.9998618663736434,1.0
+3,Random Forest,10,44,5000,microsoft-update,Software updates,0,0.0,0.1,13627,0.00041043695436840275,0.0
+3,Random Forest,10,44,5000,microsoft-update,Software updates,1,0.1,0.2,50,0.12992050874403818,0.06
+3,Random Forest,10,44,5000,microsoft-update,Software updates,2,0.2,0.30000000000000004,17,0.2222222222222222,0.0
+3,Random Forest,10,44,5000,microsoft-update,Software updates,3,0.30000000000000004,0.4,1,0.3333333333333333,0.0
+3,Random Forest,10,44,5000,microsoft-update,Software updates,4,0.4,0.5,1,0.416666666666667,1.0
+3,Random Forest,10,44,5000,microsoft-update,Software updates,5,0.5,0.6000000000000001,10,0.55,0.0
+3,Random Forest,10,44,5000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.7777777777777778,0.0
+3,Random Forest,10,44,5000,microsoft-update,Software updates,9,0.9,1.0,578,1.0,0.9982698961937716
+3,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,0,0.0,0.1,13682,0.000639621053284845,0.00029235491887151
+3,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,1,0.1,0.2,5,0.10857142857142858,0.0
+3,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,3,0.30000000000000004,0.4,1,0.31348186165188807,1.0
+3,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,4,0.4,0.5,1,0.4,0.0
+3,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,5,0.5,0.6000000000000001,18,0.5641025641025641,0.4444444444444444
+3,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,8,0.8,0.9,41,0.827116212338594,0.7560975609756098
+3,Градиентный бустинг,10,44,5000,microsoft-update,Software updates,9,0.9,1.0,537,1.0,1.0
+1,Random Forest,10,44,10000,microsoft-update,Software updates,0,0.0,0.1,13819,0.0003205473281137928,0.0011578261813445256
+1,Random Forest,10,44,10000,microsoft-update,Software updates,2,0.2,0.30000000000000004,28,0.25925925925925924,0.2857142857142857
+1,Random Forest,10,44,10000,microsoft-update,Software updates,7,0.7000000000000001,0.8,11,0.7142857142857143,0.5454545454545454
+1,Random Forest,10,44,10000,microsoft-update,Software updates,9,0.9,1.0,427,0.9998661759785883,0.9953161592505855
+1,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,0,0.0,0.1,13820,0.0003960601407142779,0.0008683068017366136
+1,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,1,0.1,0.2,1,0.16273388071751227,0.0
+1,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,2,0.2,0.30000000000000004,20,0.2342857142857143,0.25
+1,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,3,0.30000000000000004,0.4,7,0.34262296049617075,0.7142857142857143
+1,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,5,0.5,0.6000000000000001,1,0.5279496645591331,0.0
+1,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.674565422570938,1.0
+1,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.7417659092011711,1.0
+1,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,8,0.8,0.9,17,0.8888888888888888,0.9411764705882353
+1,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,9,0.9,1.0,417,0.9985611510791367,0.9952038369304557
+2,Random Forest,10,44,10000,microsoft-update,Software updates,0,0.0,0.1,27339,0.0006737685011740435,0.00025604447858370823
+2,Random Forest,10,44,10000,microsoft-update,Software updates,3,0.30000000000000004,0.4,9,0.3333333333333333,0.3333333333333333
+2,Random Forest,10,44,10000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,19,0.6744186046511627,0.42105263157894735
+2,Random Forest,10,44,10000,microsoft-update,Software updates,8,0.8,0.9,9,0.8074074074074075,0.8888888888888888
+2,Random Forest,10,44,10000,microsoft-update,Software updates,9,0.9,1.0,1194,1.0,0.9991624790619765
+2,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,0,0.0,0.1,27314,0.0006062185178595378,0.00018305630812037784
+2,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,1,0.1,0.2,35,0.12222913802965148,0.02857142857142857
+2,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,2,0.2,0.30000000000000004,2,0.25,0.0
+2,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,5,0.5,0.6000000000000001,4,0.5636877218449559,0.5
+2,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,7,0.6226938534899347,0.7142857142857143
+2,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,8,0.8,0.9,20,0.850706713792813,0.9
+2,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,9,0.9,1.0,1188,1.0,1.0
+3,Random Forest,10,44,10000,microsoft-update,Software updates,0,0.0,0.1,13662,0.00019384535520867698,0.0
+3,Random Forest,10,44,10000,microsoft-update,Software updates,1,0.1,0.2,19,0.16666666666666663,0.0
+3,Random Forest,10,44,10000,microsoft-update,Software updates,2,0.2,0.30000000000000004,15,0.24722222222222223,0.13333333333333333
+3,Random Forest,10,44,10000,microsoft-update,Software updates,5,0.5,0.6000000000000001,9,0.5555555555555556,0.2222222222222222
+3,Random Forest,10,44,10000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6153846153846154,0.0
+3,Random Forest,10,44,10000,microsoft-update,Software updates,9,0.9,1.0,579,1.0,0.9965457685664939
+3,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,0,0.0,0.1,13692,0.0004517399932815222,0.00021910604732690623
+3,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,1,0.1,0.2,3,0.10000000000000002,0.3333333333333333
+3,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,2,0.2,0.30000000000000004,4,0.21019016674411542,0.0
+3,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,3,0.30000000000000004,0.4,5,0.3333333333333333,0.2
+3,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6666666666666666,0.0
+3,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,8,0.8,0.9,1,0.805852199784949,0.0
+3,Градиентный бустинг,10,44,10000,microsoft-update,Software updates,9,0.9,1.0,579,0.9976040694978039,0.9948186528497409
+1,Random Forest,10,44,20000,microsoft-update,Software updates,0,0.0,0.1,13805,0.00020245391592733667,0.0009416877942774357
+1,Random Forest,10,44,20000,microsoft-update,Software updates,1,0.1,0.2,17,0.14478877611164243,0.23529411764705882
+1,Random Forest,10,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,20,0.23705879114171893,0.2
+1,Random Forest,10,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,7,0.3333333333333333,0.42857142857142855
+1,Random Forest,10,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,13,0.6363636363636365,0.6923076923076923
+1,Random Forest,10,44,20000,microsoft-update,Software updates,9,0.9,1.0,423,1.0,0.9976359338061466
+1,SVM (RBF),10,44,20000,microsoft-update,Software updates,0,0.0,0.1,13747,0.001418190349289379,0.0018185785989670473
+1,SVM (RBF),10,44,20000,microsoft-update,Software updates,1,0.1,0.2,103,0.10659799400439525,0.1650485436893204
+1,SVM (RBF),10,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,23,0.32017127109444427,0.5217391304347826
+1,SVM (RBF),10,44,20000,microsoft-update,Software updates,4,0.4,0.5,8,0.4613782061843109,0.875
+1,SVM (RBF),10,44,20000,microsoft-update,Software updates,8,0.8,0.9,6,0.842620111102404,0.5
+1,SVM (RBF),10,44,20000,microsoft-update,Software updates,9,0.9,1.0,398,0.9926793710173639,0.9824120603015075
+1,k-NN,10,44,20000,microsoft-update,Software updates,0,0.0,0.1,13787,0.001943555928325044,0.002973815913541742
+1,k-NN,10,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,58,0.23809523809523808,0.29310344827586204
+1,k-NN,10,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,8,0.3333333333333333,0.5
+1,k-NN,10,44,20000,microsoft-update,Software updates,4,0.4,0.5,26,0.4210526315789473,0.6153846153846154
+1,k-NN,10,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,5,0.5714285714285714,0.6
+1,k-NN,10,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,42,0.7250000000000001,0.6190476190476191
+1,k-NN,10,44,20000,microsoft-update,Software updates,8,0.8,0.9,24,0.8888888888888888,0.6666666666666666
+1,k-NN,10,44,20000,microsoft-update,Software updates,9,0.9,1.0,335,0.9929304763801222,0.991044776119403
+1,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,0,0.0,0.1,13818,0.00029314509656508104,0.0007236937328122738
+1,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,12,0.23385097801265523,0.3333333333333333
+1,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,1,0.31804133323341394,0.0
+1,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,4,0.4,0.5,6,0.4320617968026912,0.3333333333333333
+1,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,2,0.5348079191015329,0.5
+1,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,36,0.7341269841269842,0.8055555555555556
+1,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,9,0.9,1.0,410,0.9981851720956756,0.9975609756097561
+1,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,0,0.0,0.1,13780,0.0010981975686834775,0.0016690856313497822
+1,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,1,0.1,0.2,38,0.17517015742303452,0.21052631578947367
+1,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,42,0.2093023255813954,0.16666666666666666
+1,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,6,0.6715536313907572,0.6666666666666666
+1,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,2,0.7494961895160592,1.0
+1,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,8,0.8,0.9,22,0.8000000000000003,0.7727272727272727
+1,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,9,0.9,1.0,395,0.9878170231650678,0.9974683544303797
+1,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,0,0.0,0.1,13766,0.002472519735186462,0.003414208920528839
+1,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,1,0.1,0.2,22,0.16666666666666663,0.18181818181818182
+1,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,18,0.24198506807202458,0.16666666666666666
+1,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,19,0.3636363636363636,0.42105263157894735
+1,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,4,0.4,0.5,11,0.4285714285714286,0.2727272727272727
+1,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,68,0.5486472906029927,0.5735294117647058
+1,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,50,0.6545454545454545,0.76
+1,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,8,0.8,0.9,43,0.8947815775527597,0.8372093023255814
+1,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,9,0.9,1.0,288,0.9701395765893106,0.9618055555555556
+1,Дерево решений,10,44,20000,microsoft-update,Software updates,0,0.0,0.1,13830,0.0005046136101499422,0.001012292118582791
+1,Дерево решений,10,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,28,0.5416666666666666,0.6428571428571429
+1,Дерево решений,10,44,20000,microsoft-update,Software updates,8,0.8,0.9,14,0.8888888888888891,1.0
+1,Дерево решений,10,44,20000,microsoft-update,Software updates,9,0.9,1.0,413,0.9868766404199475,0.9903147699757869
+2,Random Forest,10,44,20000,microsoft-update,Software updates,0,0.0,0.1,27309,0.0004980159218442282,7.323592954703578e-05
+2,Random Forest,10,44,20000,microsoft-update,Software updates,1,0.1,0.2,34,0.11484593837535013,0.08823529411764706
+2,Random Forest,10,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,18,0.6458333333333335,0.3888888888888889
+2,Random Forest,10,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,2,0.7416666666666671,1.0
+2,Random Forest,10,44,20000,microsoft-update,Software updates,8,0.8,0.9,7,0.8333333333333333,0.8571428571428571
+2,Random Forest,10,44,20000,microsoft-update,Software updates,9,0.9,1.0,1200,1.0,0.9991666666666666
+2,SVM (RBF),10,44,20000,microsoft-update,Software updates,0,0.0,0.1,27225,0.0015166139178193455,0.00047750229568411384
+2,SVM (RBF),10,44,20000,microsoft-update,Software updates,1,0.1,0.2,102,0.17085665430147784,0.22549019607843138
+2,SVM (RBF),10,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,9,0.22413137762161772,0.4444444444444444
+2,SVM (RBF),10,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,87,0.3860568018259463,0.47126436781609193
+2,SVM (RBF),10,44,20000,microsoft-update,Software updates,4,0.4,0.5,14,0.4583333333333332,0.7142857142857143
+2,SVM (RBF),10,44,20000,microsoft-update,Software updates,9,0.9,1.0,1133,0.9955042552588407,0.9955869373345102
+2,k-NN,10,44,20000,microsoft-update,Software updates,0,0.0,0.1,27195,0.002081274849672245,0.0008457437028865601
+2,k-NN,10,44,20000,microsoft-update,Software updates,1,0.1,0.2,171,0.168344146627233,0.21637426900584794
+2,k-NN,10,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,81,0.3601160358901707,0.5679012345679012
+2,k-NN,10,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,34,0.7142857142857144,0.8235294117647058
+2,k-NN,10,44,20000,microsoft-update,Software updates,9,0.9,1.0,1089,0.9941433960269801,0.9963269054178145
+2,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,0,0.0,0.1,27274,0.0003559359412052855,3.666495563540368e-05
+2,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,1,0.1,0.2,65,0.14325299466012412,0.03076923076923077
+2,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,3,0.22703159901004522,0.3333333333333333
+2,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,8,0.36363636363636365,0.25
+2,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,12,0.6518976395535069,0.4166666666666667
+2,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.7949572190961368,1.0
+2,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,9,0.9,1.0,1207,0.9983003953131422,1.0
+2,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,0,0.0,0.1,27317,0.0032869443918894714,0.0018303620456126223
+2,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,99,0.2697915111708214,0.3434343434343434
+2,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,4,0.4,0.5,1,0.4551099435346423,0.0
+2,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,20,0.5,0.6
+2,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6288266024425304,1.0
+2,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,8,0.8,0.9,93,0.8932038834951455,0.978494623655914
+2,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,9,0.9,1.0,1039,0.9921415281018036,0.9923002887391723
+2,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,0,0.0,0.1,27272,0.003659249284157497,0.0021633910237606334
+2,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,20,0.3125,0.3
+2,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,4,0.4,0.5,40,0.4482963757543838,0.45
+2,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,91,0.5629444037539376,0.5824175824175825
+2,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,115,0.614826421114215,0.7739130434782608
+2,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,44,0.7163485643220514,0.9318181818181818
+2,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,8,0.8,0.9,39,0.8650190318895008,0.9487179487179487
+2,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,9,0.9,1.0,949,0.9443444851134295,0.9652265542676501
+2,Дерево решений,10,44,20000,microsoft-update,Software updates,0,0.0,0.1,27285,0.0011450372074920411,0.00040315191497159613
+2,Дерево решений,10,44,20000,microsoft-update,Software updates,1,0.1,0.2,41,0.14814814814814814,0.12195121951219512
+2,Дерево решений,10,44,20000,microsoft-update,Software updates,4,0.4,0.5,38,0.46000000000000013,0.42105263157894735
+2,Дерево решений,10,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,10,0.7142857142857143,0.7
+2,Дерево решений,10,44,20000,microsoft-update,Software updates,8,0.8,0.9,50,0.8695652173913043,0.86
+2,Дерево решений,10,44,20000,microsoft-update,Software updates,9,0.9,1.0,1146,0.9879715592392182,0.9921465968586387
+3,Random Forest,10,44,20000,microsoft-update,Software updates,0,0.0,0.1,13668,0.0001655944934732566,0.0
+3,Random Forest,10,44,20000,microsoft-update,Software updates,1,0.1,0.2,18,0.125,0.0
+3,Random Forest,10,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,12,0.27272727272727265,0.08333333333333333
+3,Random Forest,10,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,1,0.38636363636363635,0.0
+3,Random Forest,10,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,6,0.625,0.5
+3,Random Forest,10,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.7824074074074073,0.0
+3,Random Forest,10,44,20000,microsoft-update,Software updates,8,0.8,0.9,1,0.875,0.0
+3,Random Forest,10,44,20000,microsoft-update,Software updates,9,0.9,1.0,578,1.0,0.9982698961937716
+3,SVM (RBF),10,44,20000,microsoft-update,Software updates,0,0.0,0.1,13651,0.0018983117661551176,0.00021976411984470003
+3,SVM (RBF),10,44,20000,microsoft-update,Software updates,1,0.1,0.2,5,0.11111111111111112,0.2
+3,SVM (RBF),10,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,40,0.33096590909090906,0.175
+3,SVM (RBF),10,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,17,0.5909090909090909,0.4117647058823529
+3,SVM (RBF),10,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,15,0.6416302088789195,0.5333333333333333
+3,SVM (RBF),10,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,2,0.75,1.0
+3,SVM (RBF),10,44,20000,microsoft-update,Software updates,9,0.9,1.0,555,0.9917477609641537,0.9963963963963964
+3,k-NN,10,44,20000,microsoft-update,Software updates,0,0.0,0.1,13606,0.0020853574221654787,0.00036748493311774215
+3,k-NN,10,44,20000,microsoft-update,Software updates,1,0.1,0.2,77,0.13114754098360656,0.14285714285714285
+3,k-NN,10,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,22,0.23106060606060605,0.22727272727272727
+3,k-NN,10,44,20000,microsoft-update,Software updates,4,0.4,0.5,14,0.4864864864864867,0.5
+3,k-NN,10,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,9,0.6363636363636364,0.5555555555555556
+3,k-NN,10,44,20000,microsoft-update,Software updates,8,0.8,0.9,42,0.7999999999999998,0.7857142857142857
+3,k-NN,10,44,20000,microsoft-update,Software updates,9,0.9,1.0,515,0.988795518207283,1.0
+3,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,0,0.0,0.1,13677,0.00010944453564476756,0.0
+3,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,1,0.1,0.2,1,0.1,0.0
+3,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,9,0.3333333333333333,0.0
+3,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,4,0.4,0.5,13,0.4285714285714286,0.0
+3,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,1,0.5772073293721215,1.0
+3,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,5,0.6875,0.4
+3,Градиентный бустинг,10,44,20000,microsoft-update,Software updates,9,0.9,1.0,579,0.9998476522503932,0.998272884283247
+3,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,0,0.0,0.1,13670,0.001711570269677904,0.0002194586686174104
+3,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,1,0.1,0.2,1,0.14285714285714285,0.0
+3,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,15,0.2761904761904761,0.13333333333333333
+3,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,22,0.32352941176470584,0.18181818181818182
+3,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,3,0.5,0.6666666666666666
+3,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,14,0.6343096155326476,0.8571428571428571
+3,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,5,0.75,1.0
+3,Нейронная сеть (MLP),10,44,20000,microsoft-update,Software updates,9,0.9,1.0,555,0.9966500495835897,0.9963963963963964
+3,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,0,0.0,0.1,13625,0.0035755280917219427,0.0012477064220183486
+3,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,1,0.1,0.2,8,0.125,0.375
+3,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,5,0.2914285714285715,0.2
+3,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,5,0.3280304581340925,0.0
+3,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,90,0.5476190476190476,0.45555555555555555
+3,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,22,0.75,0.36363636363636365
+3,Логистическая регрессия,10,44,20000,microsoft-update,Software updates,9,0.9,1.0,530,0.9652073648710234,0.9641509433962264
+3,Дерево решений,10,44,20000,microsoft-update,Software updates,0,0.0,0.1,13664,0.0013048205871692643,0.00021955503512880562
+3,Дерево решений,10,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,35,0.21739130434782608,0.05714285714285714
+3,Дерево решений,10,44,20000,microsoft-update,Software updates,4,0.4,0.5,5,0.4545454545454545,0.4
+3,Дерево решений,10,44,20000,microsoft-update,Software updates,9,0.9,1.0,581,0.9745958429561202,0.9879518072289156
+1,Random Forest,20,44,20000,microsoft-update,Software updates,0,0.0,0.1,13824,0.000125805152979066,0.0007957175925925925
+1,Random Forest,20,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,3,0.20000000000000004,0.0
+1,Random Forest,20,44,20000,microsoft-update,Software updates,4,0.4,0.5,14,0.4000000000000001,0.5
+1,Random Forest,20,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,5,0.5,0.6
+1,Random Forest,20,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6999999999999996,1.0
+1,Random Forest,20,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.7999999999999994,1.0
+1,Random Forest,20,44,20000,microsoft-update,Software updates,9,0.9,1.0,437,0.9952962115433511,0.988558352402746
+1,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,0,0.0,0.1,13827,0.0003548540952858031,0.0010125117523685542
+1,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,1,0.1,0.2,1,0.13251592978227583,0.0
+1,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,5,0.2,0.2
+1,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,16,0.5080916247793115,0.5625
+1,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,15,0.6666666666666665,0.8
+1,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,8,0.8,0.9,16,0.8623423829089083,0.9375
+1,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,9,0.9,1.0,405,0.9994202701856425,0.9975308641975309
+2,Random Forest,20,44,20000,microsoft-update,Software updates,0,0.0,0.1,27269,0.00043253786412328186,0.00011001503538816971
+2,Random Forest,20,44,20000,microsoft-update,Software updates,1,0.1,0.2,66,0.13272251805871146,0.06060606060606061
+2,Random Forest,20,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,2,0.2594897168327246,0.0
+2,Random Forest,20,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,11,0.3194427060357586,0.09090909090909091
+2,Random Forest,20,44,20000,microsoft-update,Software updates,4,0.4,0.5,4,0.4353656962846859,0.5
+2,Random Forest,20,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,7,0.6,0.5714285714285714
+2,Random Forest,20,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,8,0.7,0.375
+2,Random Forest,20,44,20000,microsoft-update,Software updates,9,0.9,1.0,1203,0.9996277318799659,0.999168744804655
+2,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,0,0.0,0.1,27215,0.0001449156183748137,0.0
+2,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,1,0.1,0.2,130,0.12444803323983142,0.023076923076923078
+2,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,4,0.4,0.5,3,0.45454545454545453,0.3333333333333333
+2,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,2,0.5759175224239346,0.0
+2,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,15,0.7391304347826089,0.8
+2,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,8,0.8,0.9,6,0.875,0.6666666666666666
+2,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,9,0.9,1.0,1199,0.99945330991815,1.0
+3,Random Forest,20,44,20000,microsoft-update,Software updates,0,0.0,0.1,13697,0.0002861755836622992,0.0
+3,Random Forest,20,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,1,0.2857142857142857,0.0
+3,Random Forest,20,44,20000,microsoft-update,Software updates,4,0.4,0.5,1,0.4505494505494513,0.0
+3,Random Forest,20,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,8,0.649533371040724,0.625
+3,Random Forest,20,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.75,0.0
+3,Random Forest,20,44,20000,microsoft-update,Software updates,9,0.9,1.0,577,1.0,0.9982668977469671
+3,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,0,0.0,0.1,13678,0.0,0.0
+3,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,10,0.2,0.0
+3,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,9,0.35714285714285715,0.0
+3,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,4,0.5,0.25
+3,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,8,0.8,0.9,2,0.8,0.0
+3,Градиентный бустинг,20,44,20000,microsoft-update,Software updates,9,0.9,1.0,582,0.9985477727471461,0.9965635738831615
+1,Random Forest,30,44,20000,microsoft-update,Software updates,0,0.0,0.1,13822,0.00012058071673178024,0.0007958327304297497
+1,Random Forest,30,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,9,0.3333333333333333,0.3333333333333333
+1,Random Forest,30,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,15,0.5,0.5333333333333333
+1,Random Forest,30,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,4,0.75,0.5
+1,Random Forest,30,44,20000,microsoft-update,Software updates,8,0.8,0.9,14,0.840909090909091,0.7142857142857143
+1,Random Forest,30,44,20000,microsoft-update,Software updates,9,0.9,1.0,421,0.9996760958756209,1.0
+1,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,0,0.0,0.1,13824,0.0002447520990524565,0.0009403935185185185
+1,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,1,0.2935159021661913,1.0
+1,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,1,0.3158867510617339,0.0
+1,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,4,0.4,0.5,11,0.4285714285714286,0.2727272727272727
+1,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,8,0.559905865618453,0.5
+1,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,4,0.6711004293558309,0.5
+1,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,26,0.7777777777777779,0.8846153846153846
+1,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,9,0.9,1.0,410,1.0,0.9975609756097561
+2,Random Forest,30,44,20000,microsoft-update,Software updates,0,0.0,0.1,27278,0.0004771104091216952,0.00010997873744409414
+2,Random Forest,30,44,20000,microsoft-update,Software updates,1,0.1,0.2,58,0.1365243951450848,0.06896551724137931
+2,Random Forest,30,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,12,0.38095238095238093,0.16666666666666666
+2,Random Forest,30,44,20000,microsoft-update,Software updates,4,0.4,0.5,9,0.43350168350168355,0.4444444444444444
+2,Random Forest,30,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,1,0.561014608986509,0.0
+2,Random Forest,30,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,2,0.6605026107390881,0.5
+2,Random Forest,30,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,3,0.7687198340578455,0.6666666666666666
+2,Random Forest,30,44,20000,microsoft-update,Software updates,8,0.8,0.9,2,0.8828596643238666,0.5
+2,Random Forest,30,44,20000,microsoft-update,Software updates,9,0.9,1.0,1205,0.9992093664434313,0.9975103734439834
+2,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,0,0.0,0.1,27282,0.0003953011177948918,3.665420423722601e-05
+2,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,1,0.1,0.2,61,0.14444444444444438,0.03278688524590164
+2,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,2,0.2,0.30000000000000004,2,0.25,1.0
+2,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,7,0.6666666666666666,0.2857142857142857
+2,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,7,0.7000000000000001,0.8,22,0.7529441476644401,0.7727272727272727
+2,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,8,0.8,0.9,4,0.8333333333333334,0.75
+2,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,9,0.9,1.0,1192,0.9995169818995323,1.0
+3,Random Forest,30,44,20000,microsoft-update,Software updates,0,0.0,0.1,13679,0.0001764636428490878,0.0
+3,Random Forest,30,44,20000,microsoft-update,Software updates,1,0.1,0.2,18,0.10833333333333334,0.0
+3,Random Forest,30,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,2,0.5277777777777778,0.0
+3,Random Forest,30,44,20000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,9,0.6237251744498122,0.5555555555555556
+3,Random Forest,30,44,20000,microsoft-update,Software updates,9,0.9,1.0,577,1.0,0.9982668977469671
+3,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,0,0.0,0.1,13673,8.77201250723762e-06,0.0
+3,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,1,0.1,0.2,13,0.1178425919845376,0.0
+3,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,3,0.30000000000000004,0.4,8,0.3076923076923077,0.0
+3,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,5,0.5,0.6000000000000001,10,0.5238095238095238,0.3
+3,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,8,0.8,0.9,4,0.8823529411764706,0.25
+3,Градиентный бустинг,30,44,20000,microsoft-update,Software updates,9,0.9,1.0,577,1.0,1.0

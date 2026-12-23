@@ -1,7 +1,7 @@
 {
   "synthetic": false,
   "synthetic_warning": null,
-  "dataset": "C:\\Users\\desup\\OneDrive\\Рабочий стол\\Учеба\\вак\\data\\cesnet-tls22_xs_n200000_seed42_perdate.parquet",
+  "dataset": "C:\\Users\\desup\\OneDrive\\Рабочий стол\\Учеба\\Программа для статьи\\data\\cesnet-tls22_xs_n200000_seed42_perdate.parquet",
   "input_sha256": "e7935af15b08f8a9346fdc7f4391b04afac52b45538b3467b0e823db5b83c6f5",
   "positive_label": "google-www",
   "seeds": [

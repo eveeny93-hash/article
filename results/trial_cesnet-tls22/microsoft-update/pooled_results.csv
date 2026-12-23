@@ -1,0 +1,2 @@
+model,n_pkts,seed,max_train,positive_labels,positive_category,pass_cost,n_test_total,gain_theory,gain_ref,gain_star,gain_correction,gain_theory_ci_low,gain_theory_ci_high,gain_ref_ci_low,gain_ref_ci_high,gain_star_ci_low,gain_star_ci_high,gain_correction_ci_low,gain_correction_ci_high
+Random Forest,10,42,5000,microsoft-update,Software updates,2255.0,57140,0.4981686104777554,0.4981686104777554,0.4981686104777554,0.0,0.4867595630460996,0.5088925085170067,0.4867595630460996,0.5088925085170067,0.4867595630460996,0.5088925085170067,0.0,0.0

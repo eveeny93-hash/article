@@ -1,0 +1,22 @@
+fold,model,n_pkts,seed,max_train,positive_labels,positive_category,bin,bin_low,bin_high,count,mean_probability,observed_positive_rate
+1,Random Forest,10,42,5000,microsoft-update,Software updates,0,0.0,0.1,13787,0.00036883766121453804,0.0007978530499746138
+1,Random Forest,10,42,5000,microsoft-update,Software updates,1,0.1,0.2,39,0.10683760683760685,0.23076923076923078
+1,Random Forest,10,42,5000,microsoft-update,Software updates,3,0.30000000000000004,0.4,39,0.3469079939668176,0.41025641025641024
+1,Random Forest,10,42,5000,microsoft-update,Software updates,4,0.4,0.5,1,0.41470588235294065,1.0
+1,Random Forest,10,42,5000,microsoft-update,Software updates,5,0.5,0.6000000000000001,6,0.6,0.8333333333333334
+1,Random Forest,10,42,5000,microsoft-update,Software updates,9,0.9,1.0,413,1.0,1.0
+2,Random Forest,10,42,5000,microsoft-update,Software updates,0,0.0,0.1,27268,0.0006756466794815453,7.334604664808566e-05
+2,Random Forest,10,42,5000,microsoft-update,Software updates,1,0.1,0.2,64,0.1611328125,0.140625
+2,Random Forest,10,42,5000,microsoft-update,Software updates,3,0.30000000000000004,0.4,15,0.36666666666666653,0.13333333333333333
+2,Random Forest,10,42,5000,microsoft-update,Software updates,4,0.4,0.5,1,0.46904761904761905,1.0
+2,Random Forest,10,42,5000,microsoft-update,Software updates,5,0.5,0.6000000000000001,28,0.5865587614356087,0.4642857142857143
+2,Random Forest,10,42,5000,microsoft-update,Software updates,6,0.6000000000000001,0.7000000000000001,1,0.6800000000000005,0.0
+2,Random Forest,10,42,5000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.7599999999999998,1.0
+2,Random Forest,10,42,5000,microsoft-update,Software updates,9,0.9,1.0,1192,1.0,0.9991610738255033
+3,Random Forest,10,42,5000,microsoft-update,Software updates,0,0.0,0.1,13640,0.0011134434026760453,0.0001466275659824047
+3,Random Forest,10,42,5000,microsoft-update,Software updates,1,0.1,0.2,59,0.1083836612767063,0.03389830508474576
+3,Random Forest,10,42,5000,microsoft-update,Software updates,2,0.2,0.30000000000000004,5,0.25,0.2
+3,Random Forest,10,42,5000,microsoft-update,Software updates,3,0.30000000000000004,0.4,2,0.3267045454545455,0.0
+3,Random Forest,10,42,5000,microsoft-update,Software updates,4,0.4,0.5,5,0.4392045454545455,0.6
+3,Random Forest,10,42,5000,microsoft-update,Software updates,7,0.7000000000000001,0.8,1,0.75,0.0
+3,Random Forest,10,42,5000,microsoft-update,Software updates,9,0.9,1.0,573,1.0,1.0
