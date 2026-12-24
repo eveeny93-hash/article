@@ -1,0 +1,50 @@
+{
+  "synthetic": false,
+  "synthetic_warning": null,
+  "dataset": "C:\\Users\\desup\\OneDrive\\Рабочий стол\\Учеба\\Программа для статьи\\data\\cesnet-quic22_xs_n100000_seed42.parquet",
+  "input_sha256": "8ad45648fce63d14a0dbbc2be64d7037d1e3422ad34a869b9433d3549f8d55c1",
+  "positive_label": "google-services",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "train_sizes": [
+    5000,
+    10000,
+    20000
+  ],
+  "windows": [
+    5,
+    10,
+    20,
+    30
+  ],
+  "folds": 3,
+  "calendar_split": true,
+  "n_calendar_groups": 29,
+  "packages": {
+    "numpy": "2.1.3",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.9.2",
+    "requests": "2.32.3",
+    "threadpoolctl": "3.8.0",
+    "cesnet-datazoo": "0.2.0"
+  },
+  "runtime": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+    "logical_cpu_count": 8,
+    "python": "3.11.9"
+  },
+  "group_fields_available": [
+    "asn",
+    "client",
+    "domain"
+  ],
+  "group_overlap_audit": "see group_overlap_audit.csv",
+  "independent_flows": "not established by temporal split; group overlap is diagnostic only"
+}

@@ -1,0 +1,2 @@
+positive_labels,train_week,test_week,window,model,seed,max_train,n_train,n_test,pos_test,rho_avg_packet_share,tau_theory,pr_auc,cost_pass_all,cost_mean_rho,cost_realized_mixed_counters,gain_mean_rho_percent,gain_realized_mixed_counters_percent,rho_limitation
+office-365,2021-W40,2021-W41,10,Градиентный бустинг,46,30000,30000,99998,3519,0.3763536056513772,0.9697606144702172,0.8328896272370697,3519.0,3392.7379271872314,3463.7421784750104,3.588010025938294,1.5702705747368455,TLS packet-share uses PPI payload packets over PACKETS including ACK

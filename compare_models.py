@@ -362,18 +362,27 @@ def metrics(y, pred):
     )
 
 
-def cost(y, pred, c_fp, c_fn, rho_avg=0.0):
+def cost(y, pred, c_fp, c_fn, rho=0.0, rho_avg=None):
+    """C_block=c_fp+c_fn*q for true blocked positives; FP gets c_fp, FN c_fn."""
+    if rho_avg is not None:
+        rho = rho_avg
+    y = np.asarray(y, dtype=int)
+    pred = np.asarray(pred, dtype=int)
+    tp = (pred == 1) & (y == 1)
+    rho = np.asarray(rho, dtype=float)
+    if rho.ndim == 0:
+        rho_value = float(rho)
+        transmitted_cost = c_fn * rho_value * tp
+    else:
+        if rho.shape != y.shape:
+            raise ValueError("per-flow rho must have the same shape as y")
+        transmitted_cost = c_fn * rho * tp
     tp, fp, fn, _ = confusion(y, pred)
-    return c_fp * fp + c_fn * fn + c_fn * rho_avg * tp
+    return float(c_fp * fp + c_fn * fn + transmitted_cost.sum())
 
 
 def cost_realized(y, pred, c_fp, c_fn, rho_flow_part):
-    y = np.asarray(y, dtype=int)
-    pred = np.asarray(pred, dtype=int)
-    fp = int(((pred == 1) & (y == 0)).sum())
-    fn = int(((pred == 0) & (y == 1)).sum())
-    blocked_target = (pred == 1) & (y == 1)
-    return float(c_fp * fp + c_fn * fn + c_fn * np.asarray(rho_flow_part)[blocked_target].sum())
+    return cost(y, pred, c_fp, c_fn, rho_flow_part)
 
 
 def fit_length_rho_model(X_fit, observed_fit, total_fit, y_fit, X_test, observed_test, seed):
@@ -412,16 +421,16 @@ def best_threshold(p, y, c_fp, c_fn, rho_avg=0.0):
     return float(grid[int(np.argmin(costs))])
 
 
-def bootstrap_gain(y, pred, c_fp, c_fn, rho_avg=0.0, n_bootstrap=500, seed=SEED):
+def bootstrap_gain(y, pred, c_fp, c_fn, rho=0.0, n_bootstrap=500, seed=SEED):
     """Paired test-set bootstrap for cost savings versus pass-all."""
     y = np.asarray(y, dtype=int)
     pred = np.asarray(pred, dtype=int)
+    rho = np.asarray(rho, dtype=float)
     pass_cost = c_fn * y
-    block_cost = (
-        c_fp * ((pred == 1) & (y == 0))
-        + c_fn * ((pred == 0) & (y == 1))
-        + c_fn * rho_avg * ((pred == 1) & (y == 1))
-    )
+    if rho.ndim == 0:
+        block_cost = sample_loss(y, pred, c_fp, c_fn, float(rho))
+    else:
+        block_cost = sample_loss(y, pred, c_fp, c_fn, rho)
     gains = pass_cost - block_cost
     baseline_cost = float(pass_cost.sum())
     observed_gain = float(gains.sum())
@@ -440,9 +449,8 @@ def bootstrap_gain(y, pred, c_fp, c_fn, rho_avg=0.0, n_bootstrap=500, seed=SEED)
     rng = np.random.default_rng(seed)
     bootstrap_gains = np.empty(n_bootstrap)
     bootstrap_relative = np.full(n_bootstrap, np.nan)
-    batch_size = min(50, n_bootstrap)
-    for start in range(0, n_bootstrap, batch_size):
-        stop = min(start + batch_size, n_bootstrap)
+    for start in range(0, n_bootstrap, 50):
+        stop = min(start + 50, n_bootstrap)
         indices = rng.integers(0, len(y), size=(stop - start, len(y)))
         sampled_gain = gains[indices].sum(axis=1)
         sampled_baseline = pass_cost[indices].sum(axis=1)
@@ -453,7 +461,6 @@ def bootstrap_gain(y, pred, c_fp, c_fn, rho_avg=0.0, n_bootstrap=500, seed=SEED)
             out=bootstrap_relative[start:stop],
             where=sampled_baseline > 0,
         )
-
     gain_low, gain_high = np.percentile(bootstrap_gains, [2.5, 97.5])
     relative_low, relative_high = np.nanpercentile(bootstrap_relative, [2.5, 97.5])
     return dict(
@@ -639,13 +646,21 @@ def select_candidate(name, X_train, y_train, X_tune, y_tune, seed=SEED, n_jobs=-
     return clone(best_candidate), best_score
 
 
-def sample_loss(y, pred, c_fp, c_fn, rho_avg=0.0):
+def sample_loss(y, pred, c_fp, c_fn, rho=0.0):
     y = np.asarray(y, dtype=int)
     pred = np.asarray(pred, dtype=int)
+    blocked_true = (pred == 1) & (y == 1)
+    rho = np.asarray(rho, dtype=float)
+    if rho.ndim == 0:
+        transmitted = c_fn * float(rho) * blocked_true
+    else:
+        if rho.shape != y.shape:
+            raise ValueError("per-flow rho must have the same shape as y")
+        transmitted = c_fn * rho * blocked_true
     return (
         c_fp * ((pred == 1) & (y == 0))
         + c_fn * ((pred == 0) & (y == 1))
-        + c_fn * rho_avg * ((pred == 1) & (y == 1))
+        + transmitted
     ).astype(float)
 
 
@@ -1019,6 +1034,7 @@ def run_window(
             p_test = calibrator.predict(raw_score(model, X[test_slice]))
             y_threshold = y[threshold_slice]
             y_test = y[test_slice]
+            rho_test = rho_flow[test_slice] if rho_flow is not None else None
             tau_star = best_threshold(p_threshold, y_threshold, args.c_fp, args.c_fn, rho_avg)
             pred_05 = (p_test >= 0.5).astype(int)
             pred_theory = (p_test >= tau_theory).astype(int)
@@ -1055,7 +1071,7 @@ def run_window(
                 n_threshold=threshold_slice.stop - threshold_slice.start,
                 n_test=len(y_test),
                 pos_train=int(y_fit.sum()),
-                pos_tune=int(y[tune_slice].sum()),
+                pos_tune=int(y[tune_indices].sum()),
                 pos_calibration=int(y[calibration_slice].sum()),
                 pos_threshold=int(y_threshold.sum()),
                 pos_test=int(y_test.sum()),
@@ -1069,22 +1085,28 @@ def run_window(
                 ece=expected_calibration_error(y_test, p_test),
                 **metrics(y_test, pred_05),
                 cost_pass_all=args.c_fn * int(y_test.sum()),
-                cost_block_argmax=cost(y_test, pred_05, args.c_fp, args.c_fn, rho_avg),
-                cost_block_theory=cost(y_test, pred_theory, args.c_fp, args.c_fn, rho_avg),
-                cost_block_ref=cost(y_test, pred_ref, args.c_fp, args.c_fn, rho_avg),
+                cost_block_argmax=cost(y_test, pred_05, args.c_fp, args.c_fn, rho_test if rho_test is not None else rho_avg),
+                cost_block_theory=cost(y_test, pred_theory, args.c_fp, args.c_fn, rho_test if rho_test is not None else rho_avg),
+                cost_block_ref=cost(y_test, pred_ref, args.c_fp, args.c_fn, rho_test if rho_test is not None else rho_avg),
                 tau_ref=tau_reference,
                 tau_theory=tau_theory,
                 tau_star=tau_star,
                 rho_avg_length_model=rho_length_avg,
                 tau_length_model=tau_length,
                 rho_length_model_available=rho_length_test is not None,
-                cost_block_tau_star=cost(y_test, pred_tau_star, args.c_fp, args.c_fn, rho_avg),
+                cost_block_tau_star=cost(
+                    y_test,
+                    pred_tau_star,
+                    args.c_fp,
+                    args.c_fn,
+                    rho_test if rho_test is not None else rho_avg,
+                ),
                 **bootstrap_gain(
                     y_test,
                     pred_tau_star,
                     args.c_fp,
                     args.c_fn,
-                    rho_avg,
+                    rho_test if rho_test is not None else rho_avg,
                     args.bootstrap,
                     seed + fold_id,
                 ),
@@ -1103,7 +1125,13 @@ def run_window(
             lat_med, lat_p99 = single_flow_latency_ms(model, X[test_slice])
             row.update(latency_median_ms=lat_med, latency_p99_ms=lat_p99)
             theory_gain = bootstrap_gain(
-                y_test, pred_theory, args.c_fp, args.c_fn, rho_avg, args.bootstrap, seed + fold_id
+                y_test,
+                pred_theory,
+                args.c_fp,
+                args.c_fn,
+                rho_test if rho_test is not None else rho_avg,
+                args.bootstrap,
+                seed + fold_id,
             )
             row.update(
                 {key.replace("tau_star", "theory"): value for key, value in theory_gain.items()}
@@ -1231,12 +1259,19 @@ def run_window(
                 name, {key: [] for key in ("pass_all", "theory", "ref", "star")}
             )
             store["pass_all"].append(args.c_fn * y_test.astype(float))
-            store["theory"].append(sample_loss(y_test, pred_theory, args.c_fp, args.c_fn, rho_avg))
-            store["ref"].append(sample_loss(y_test, pred_ref, args.c_fp, args.c_fn, rho_avg))
-            store["star"].append(sample_loss(y_test, pred_tau_star, args.c_fp, args.c_fn, rho_avg))
+            pooled_rho = rho_test if rho_test is not None else rho_avg
+            store["theory"].append(sample_loss(y_test, pred_theory, args.c_fp, args.c_fn, pooled_rho))
+            store["ref"].append(sample_loss(y_test, pred_ref, args.c_fp, args.c_fn, pooled_rho))
+            store["star"].append(sample_loss(y_test, pred_tau_star, args.c_fp, args.c_fn, pooled_rho))
             rows.append(row)
             model_predictions[name] = pred_tau_star
-            model_losses[name] = sample_loss(y_test, pred_tau_star, args.c_fp, args.c_fn, rho_avg)
+            model_losses[name] = sample_loss(
+                y_test,
+                pred_tau_star,
+                args.c_fp,
+                args.c_fn,
+                rho_test if rho_test is not None else rho_avg,
+            )
             reliability.extend(reliability_rows(y_test, p_test, context))
 
             for obs_legit in args.obs_legit_grid:
@@ -1285,7 +1320,7 @@ def run_window(
                 elif np.isclose(threshold, tau_reference):
                     markers.append("tau_0.952")
                 elif np.isclose(threshold, tau_theory):
-                    markers.append("tau_theory")
+                    markers.append("theoretical tau")
                 if np.isclose(threshold, tau_theory) and "tau_theory" not in markers:
                     markers.append("tau_theory")
                 if np.isclose(threshold, tau_star):
@@ -1296,7 +1331,11 @@ def run_window(
                         threshold=float(threshold),
                         threshold_marker="|".join(markers),
                         test_cost=cost(
-                            y_test, (p_test >= threshold).astype(int), args.c_fp, args.c_fn, rho_avg
+                            y_test,
+                            (p_test >= threshold).astype(int),
+                            args.c_fp,
+                            args.c_fn,
+                            rho_test if rho_test is not None else rho_avg,
                         ),
                     )
                 )
@@ -1308,12 +1347,13 @@ def run_window(
                     p_threshold, y_threshold, c_fp_ratio, args.c_fn, rho_avg
                 )
                 ratio_prediction = (p_test >= ratio_tau_star).astype(int)
+                ratio_rho = rho_test if rho_test is not None else rho_avg
                 ratio_result = bootstrap_gain(
                     y_test,
                     ratio_prediction,
                     c_fp_ratio,
                     args.c_fn,
-                    rho_avg,
+                    ratio_rho,
                     args.bootstrap,
                     seed + fold_id,
                 )
@@ -1325,7 +1365,7 @@ def run_window(
                         tau_star=ratio_tau_star,
                         cost_pass_all=args.c_fn * int(y_test.sum()),
                         cost_tau_star=cost(
-                            y_test, ratio_prediction, c_fp_ratio, args.c_fn, rho_avg
+                            y_test, ratio_prediction, c_fp_ratio, args.c_fn, ratio_rho
                         ),
                         **ratio_result,
                     )
@@ -1499,7 +1539,7 @@ def write_plots(curves, sensitivity, reliability, output_dir, main_window):
     axis.grid(alpha=0.25)
     axis.legend(fontsize="small")
     figure.tight_layout()
-    figure.savefig(os.path.join(output_dir, "threshold_cost_curve.png"), dpi=160)
+    figure.savefig(os.path.join(output_dir, "threshold_cost_curve.png"), dpi=300)
     plt.close(figure)
 
     main_sensitivity = sensitivity[sensitivity.n_pkts == main_window]
@@ -1526,7 +1566,7 @@ def write_plots(curves, sensitivity, reliability, output_dir, main_window):
     axis.grid(alpha=0.25)
     axis.legend(fontsize="small")
     figure.tight_layout()
-    figure.savefig(os.path.join(output_dir, "cost_ratio_sensitivity.png"), dpi=160)
+    figure.savefig(os.path.join(output_dir, "cost_ratio_sensitivity.png"), dpi=300)
     plt.close(figure)
 
     main_reliability = reliability[reliability.n_pkts == main_window]
@@ -1557,7 +1597,7 @@ def write_plots(curves, sensitivity, reliability, output_dir, main_window):
     axis.grid(alpha=0.25)
     axis.legend(fontsize="small")
     figure.tight_layout()
-    figure.savefig(os.path.join(output_dir, "reliability_diagram.png"), dpi=160)
+    figure.savefig(os.path.join(output_dir, "reliability_diagram.png"), dpi=300)
     plt.close(figure)
 
 
@@ -1580,7 +1620,8 @@ def run_checkpointed_window(
     calendar_groups,
 ):
     task_config = {
-        "checkpoint_schema": 5,
+        "checkpoint_schema": 6,
+        "cost_model_version": "per-flow-rho-v2",
         "split_strategy": "calendar groups" if calendar_groups is not None else "row order",
         "calendar_group": getattr(args, "calendar_group", "date"),
         "positive": positive_target,
@@ -1779,7 +1820,7 @@ def main():
     )
     ap.add_argument(
         "--observation-cost-target",
-        type=float,
+               type=float,
         default=0.4,
         help="стоимость воздержания для целевого потока в долях c_fn",
     )

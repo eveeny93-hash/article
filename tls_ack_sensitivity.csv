@@ -1,0 +1,6 @@
+scenario,method,n_flows,mean_q,short_ppi_lt_total_share,note
+tls_mixed_packet_counters,measured_counter_mismatch_not_useful_bytes,200000,0.34311695863030744,1.0,PPI omits zero-payload packets; PACKETS includes them
+quic_packet_counters,packet_share_consistent_for_quic,1000000,0.41735047079344023,0.0,QUIC acknowledgements remain in both PPI and packet counters
+tls_payload_bytes_over_l3_bytes,scenario_mixed_units_not_useful_byte_measurement,5000,0.6168261668454648,1.0,PPI SIZE is TCP payload; BYTES is CESNET byte counter of the whole flow
+tls_short_flow_same_stream_comparison,payload_packet_scenario_vs_mixed_counters,129743,0.8801232576425365,1.0,same short TLS flows: mixed q mean=0.4272; payload-packet scenario q mean=0.8801
+tls_omitted_packets_datazoo_sample,measured_omitted_packet_count,5000,228.3986,1.0,mean omitted packets = PACKETS+PACKETS_REV-PPI_LEN

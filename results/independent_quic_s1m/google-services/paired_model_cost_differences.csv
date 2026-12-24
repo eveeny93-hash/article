@@ -1,0 +1,10 @@
+fold,n_pkts,seed,max_train,positive_labels,model_a,model_b,cost_difference_a_minus_b,ci_low,ci_high
+1,10,42,20000,google-services,Random Forest,Градиентный бустинг,-371.87695867532767,,
+2,10,42,20000,google-services,Random Forest,Градиентный бустинг,-452.62043823373926,,
+3,10,42,20000,google-services,Random Forest,Градиентный бустинг,-180.38574212879067,,
+1,10,43,20000,google-services,Random Forest,Градиентный бустинг,-412.5513573907999,,
+2,10,43,20000,google-services,Random Forest,Градиентный бустинг,-123.86441073184812,,
+3,10,43,20000,google-services,Random Forest,Градиентный бустинг,-177.56010633516001,,
+1,10,44,20000,google-services,Random Forest,Градиентный бустинг,-399.7288326772095,,
+2,10,44,20000,google-services,Random Forest,Градиентный бустинг,-319.84923445115527,,
+3,10,44,20000,google-services,Random Forest,Градиентный бустинг,-38.92881387190743,,

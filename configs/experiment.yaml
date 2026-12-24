@@ -1,0 +1,11 @@
+dataset: CESNET-QUIC22
+size: XS
+sample_size: 100000
+seeds: [42, 43, 44]
+train_sizes: [5000, 10000, 20000]
+main_window: 10
+windows: [5, 10, 20, 30]
+folds: 3
+bootstrap: 500
+jobs: 1
+cost_model_version: per-flow-rho-v2

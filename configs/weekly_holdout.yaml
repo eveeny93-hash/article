@@ -1,0 +1,4 @@
+calendar_group: week
+train_window: strict_previous_week
+test_window: next_week
+seeds: [42, 43, 44]

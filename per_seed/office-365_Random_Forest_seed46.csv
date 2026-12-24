@@ -1,0 +1,2 @@
+positive_labels,train_week,test_week,window,model,seed,max_train,n_train,n_test,pos_test,rho_avg_packet_share,tau_theory,pr_auc,cost_pass_all,cost_mean_rho,cost_realized_mixed_counters,gain_mean_rho_percent,gain_realized_mixed_counters_percent,rho_limitation
+office-365,2021-W40,2021-W41,10,Random Forest,46,30000,30000,99998,3519,0.3763536056513772,0.9697606144702172,0.8491407863501859,3519.0,3055.2758281454694,3134.331551325086,13.177725827068217,10.93118637894044,TLS packet-share uses PPI payload packets over PACKETS including ACK

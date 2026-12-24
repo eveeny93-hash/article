@@ -1,0 +1,49 @@
+{
+  "tls_parquet": {
+    "file": "data\\cesnet-tls22_xs_n200000_seed42_perdate.parquet",
+    "n_flows": 200000,
+    "ppi_len_mean": 15.476425,
+    "total_packets_mean": 200.590225,
+    "short_flows": 129743,
+    "short_ppi_lt_total": 129743,
+    "short_ppi_eq_total": 0,
+    "short_ppi_gt_total": 0,
+    "omitted_packets_mean_short": 10.499841995329227,
+    "omitted_packets_median_short": 10.0,
+    "mixed_q_mean": 0.34311695863030744,
+    "short_q_mixed_mean": 0.4272338891528232,
+    "short_q_payload_packet_scenario_mean": 0.8801232576425365,
+    "window_payload_bytes_mean": 6241.65061,
+    "min_nonzero_ppi_size": 1.0,
+    "zero_ppi_slots_inside_prefix": 0
+  },
+  "quic_parquet": {
+    "file": "data\\cesnet-quic22_s_n1000000_seed42.parquet",
+    "n_flows": 1000000,
+    "ppi_len_mean": 23.148404,
+    "total_packets_mean": 208.582479,
+    "short_flows": 609794,
+    "short_ppi_lt_total": 0,
+    "short_ppi_eq_total": 609794,
+    "short_ppi_gt_total": 0,
+    "omitted_packets_mean_short": 0.0,
+    "omitted_packets_median_short": 0.0,
+    "mixed_q_mean": 0.41735047079344023,
+    "short_q_mixed_mean": 0.5802791229311142,
+    "short_q_payload_packet_scenario_mean": 0.5802791229311142,
+    "window_payload_bytes_mean": 6155.699947,
+    "min_nonzero_ppi_size": 21.0,
+    "zero_ppi_slots_inside_prefix": 0
+  },
+  "tls_datazoo_sample": {
+    "n": 5000,
+    "ppi_len_equals_counted": true,
+    "share_ppi_lt_total": 1.0,
+    "omitted_packets_mean": 228.3986,
+    "q_mixed_packets_mean": 0.33855028275697713,
+    "q_payload_over_l3_bytes_mean": 0.6168261668454648,
+    "ack_flags_available": false,
+    "useful_total_payload_bytes_available": false
+  },
+  "limitation": "CESNET-TLS22 XS in DataZoo does not expose per-packet ACK flags or total payload-byte counters. Histogram features are unavailable for this dataset size. Useful transmitted volume cannot be measured exactly."
+}

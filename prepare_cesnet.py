@@ -69,6 +69,13 @@ def convert_frame(frame, day_index=None):
         pd.to_numeric(frame["PACKETS"], errors="coerce").fillna(0)
         + pd.to_numeric(frame["PACKETS_REV"], errors="coerce").fillna(0)
     ).to_numpy()
+    if {"BYTES", "BYTES_REV"}.issubset(frame.columns):
+        output["flow_total_bytes"] = (
+            pd.to_numeric(frame["BYTES"], errors="coerce").fillna(0)
+            + pd.to_numeric(frame["BYTES_REV"], errors="coerce").fillna(0)
+        ).to_numpy()
+    if "PPI_LEN" in frame.columns:
+        output["ppi_len"] = pd.to_numeric(frame["PPI_LEN"], errors="coerce").fillna(0).to_numpy()
     for source_column, output_column in (
         ("QUIC_SNI", "sni"),
         ("TLS_SNI", "sni"),

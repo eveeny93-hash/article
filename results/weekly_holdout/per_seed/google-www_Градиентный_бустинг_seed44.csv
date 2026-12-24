@@ -1,0 +1,2 @@
+positive_labels,train_week,test_week,window,model,seed,max_train,n_train,n_test,pos_test,rho_avg_packet_share,tau_theory,pr_auc,cost_pass_all,cost_mean_rho,cost_realized_mixed_counters,gain_mean_rho_percent,gain_realized_mixed_counters_percent,rho_limitation
+google-www,2021-W40,2021-W41,10,Градиентный бустинг,44,30000,30000,99998,2479,0.2950900033081714,0.9659544525040458,0.9070548657120789,2479.0,1907.5222357793755,1925.9861573879796,23.052753699904176,22.307940403873353,TLS packet-share uses PPI payload packets over PACKETS including ACK

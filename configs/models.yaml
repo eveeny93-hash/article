@@ -1,0 +1,9 @@
+models:
+  - rf
+  - gb
+  - svm
+  - knn
+  - mlp
+  - lr
+  - dt
+curve_models: [rf, gb]

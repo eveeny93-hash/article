@@ -1,0 +1,11 @@
+{
+  "table_1_rows": 42,
+  "table_2_rows": 16,
+  "table_3_rows": 4,
+  "sources": {
+    "quic_100k": "results/run_cesnet-quic22",
+    "tls_200k": "results/run_cesnet-tls22",
+    "quic_s1m": "results\\independent_quic_s1m",
+    "weekly": "results/weekly_holdout/weekly_holdout.csv"
+  }
+}

@@ -79,9 +79,11 @@ $ServiceArgs = @()
 foreach ($Service in ($PositiveSweep -split ",")) {
     if ($Service.Trim()) { $ServiceArgs += @("--service", $Service.Trim()) }
 }
-& $Python "rebuild_from_probabilities.py" $MainOut --out (Join-Path $MainOut "rebuilt") @ServiceArgs
-if ($LASTEXITCODE -ne 0) { throw "Probability rebuild failed with exit code $LASTEXITCODE" }
+$RebuildScript = Join-Path $PSScriptRoot 'rebuild_from_probabilities.py'
+if (Test-Path $RebuildScript) {
+    & $Python $RebuildScript $MainOut --out (Join-Path $MainOut 'rebuilt') @ServiceArgs
+    if ($LASTEXITCODE -ne 0) { throw "Probability rebuild failed with exit code $LASTEXITCODE" }
+}
 
 Write-Host "Pipeline completed. Main results: $MainOut"
 Write-Host "Article tables and figures: $TablesOut"
-Write-Host "Rebuilt-from-probabilities tables: $(Join-Path $MainOut 'rebuilt')"

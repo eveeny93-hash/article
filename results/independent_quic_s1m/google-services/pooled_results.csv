@@ -1,0 +1,7 @@
+model,n_pkts,seed,max_train,positive_labels,positive_category,pass_cost,n_test_total,gain_theory,gain_ref,gain_star,gain_correction,gain_theory_ci_low,gain_theory_ci_high,gain_ref_ci_low,gain_ref_ci_high,gain_star_ci_low,gain_star_ci_high,gain_correction_ci_low,gain_correction_ci_high
+Random Forest,10,42,20000,google-services,Other services and APIs,19816.0,292706,0.2289082835674039,0.22612565614241042,0.23128006309337312,0.0027826274249935054,,,,,,,,
+Градиентный бустинг,10,42,20000,google-services,Other services and APIs,19816.0,292706,0.18128897503909847,0.1776433299298228,0.1803961615847941,0.003645645109275682,,,,,,,,
+Random Forest,10,43,20000,google-services,Other services and APIs,19816.0,292706,0.22558925032721355,0.21735358824504958,0.22734758381896547,0.008235662082163994,,,,,,,,
+Градиентный бустинг,10,43,20000,google-services,Other services and APIs,19816.0,292706,0.1867151712652878,0.17679246970979934,0.19180990072170945,0.009922701555488436,,,,,,,,
+Random Forest,10,44,20000,google-services,Other services and APIs,19816.0,292706,0.2537613355202223,0.2537613355202223,0.2533532770189736,0.0,,,,,,,,
+Градиентный бустинг,10,44,20000,google-services,Other services and APIs,19816.0,292706,0.21742158532198874,0.20586698642593737,0.21529380260176234,0.011554598896051416,,,,,,,,

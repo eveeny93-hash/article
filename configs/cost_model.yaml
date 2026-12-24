@@ -1,0 +1,5 @@
+cost_fixed_fp: 20
+cost_missed_positive_fn: 1
+cost_model_version: per-flow-rho-v2
+transmitted_fraction: observed_packets / total_packets
+ack_note: "CESNET export exposes aggregate PACKETS/PACKETS_REV and PPI, not ACK/useful-byte flags; no ACK-clean numerator/denominator is inferred."

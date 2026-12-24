@@ -329,6 +329,23 @@ def plot_reliability(frame, output, suffix):
     save_figure(figure, output, f"reliability_{suffix}")
 
 
+def algorithm_comparison(frame):
+    """Table 1: per-algorithm classification metrics from original per-seed/fold rows."""
+    if frame.empty:
+        return pd.DataFrame()
+    keys = [c for c in ("source", "positive_labels", "positive_category", "model", "n_pkts", "max_train") if c in frame.columns]
+    aggregations = {}
+    for column in ("pr_auc", "f1", "brier", "ece", "latency_median_ms", "latency_p99_ms"):
+        if column in frame.columns:
+            aggregations[column + "_mean"] = (column, "mean")
+            aggregations[column + "_sd"] = (column, "std")
+    if "seed" in frame.columns:
+        aggregations["n_seeds"] = ("seed", "nunique")
+    if "fold" in frame.columns:
+        aggregations["n_folds"] = ("fold", "nunique")
+    return frame.groupby(keys, as_index=False, dropna=False).agg(**aggregations) if aggregations else pd.DataFrame()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("dirs", nargs="+", help="one or more compare_models.py result directories")
@@ -339,6 +356,7 @@ def main():
 
     sources = {name: load_sources(args.dirs, filename) for name, filename in TABLE_SOURCES.items()}
     tables = {
+        "table_1": algorithm_comparison(load_sources(args.dirs, "all_results.csv")),
         "table_2_model_gains": model_gains(sources["model_gains"]),
         "table_3_correction_by_seed": correction_by_seed(sources["correction_by_seed"]),
         "table_4_learning_curve": learning_curve(sources["learning_curve"]),

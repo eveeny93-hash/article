@@ -1,0 +1,63 @@
+{
+  "data": "C:\\Users\\desup\\OneDrive\\Рабочий стол\\Учеба\\Программа для статьи\\data\\cesnet-quic22_s_n1000000_seed42.parquet",
+  "results": "C:\\Users\\desup\\OneDrive\\Рабочий стол\\Учеба\\Программа для статьи\\results\\independent_quic_s1m",
+  "n_probability_files": 36,
+  "summary": [
+    {
+      "positive_labels": "google-services",
+      "model": "Random Forest",
+      "n_pkts": 10,
+      "max_train": 20000,
+      "n_seeds": 3,
+      "gain_mean_rho_percent": 25.733655433613762,
+      "gain_mean_rho_sd": 1.6257651545035436,
+      "gain_realized_percent": 23.608628980494654,
+      "gain_realized_sd": 1.539673427029863,
+      "rho_mean_blocked_positive": 0.4687863113728267,
+      "pr_auc_mean": 0.8587267978168663,
+      "pr_auc_sd": 0.0008600286348855838
+    },
+    {
+      "positive_labels": "google-services",
+      "model": "Градиентный бустинг",
+      "n_pkts": 10,
+      "max_train": 20000,
+      "n_seeds": 3,
+      "gain_mean_rho_percent": 21.59676243087228,
+      "gain_mean_rho_sd": 1.9947981296402924,
+      "gain_realized_percent": 19.514191054212514,
+      "gain_realized_sd": 1.948457935377736,
+      "rho_mean_blocked_positive": 0.4682544690778931,
+      "pr_auc_mean": 0.8657595585629517,
+      "pr_auc_sd": 0.004488131763775625
+    },
+    {
+      "positive_labels": "google-www",
+      "model": "Random Forest",
+      "n_pkts": 10,
+      "max_train": 20000,
+      "n_seeds": 3,
+      "gain_mean_rho_percent": 3.1227884347893706,
+      "gain_mean_rho_sd": 0.48549045861977025,
+      "gain_realized_percent": -1.137514375982706,
+      "gain_realized_sd": 1.219914316190583,
+      "rho_mean_blocked_positive": 0.8781827130228171,
+      "pr_auc_mean": 0.6837211650454793,
+      "pr_auc_sd": 0.004744882693692771
+    },
+    {
+      "positive_labels": "google-www",
+      "model": "Градиентный бустинг",
+      "n_pkts": 10,
+      "max_train": 20000,
+      "n_seeds": 3,
+      "gain_mean_rho_percent": 1.5594394633216087,
+      "gain_mean_rho_sd": 1.2647328009728385,
+      "gain_realized_percent": -2.662952812216222,
+      "gain_realized_sd": 1.39031495077609,
+      "rho_mean_blocked_positive": 0.8308111684511591,
+      "pr_auc_mean": 0.7412240878933191,
+      "pr_auc_sd": 0.0049613766326546144
+    }
+  ]
+}
