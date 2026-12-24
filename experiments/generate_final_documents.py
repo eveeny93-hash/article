@@ -775,7 +775,7 @@ def article() -> Document:
     add_h(document, "Доступность данных и кода")
     add_p(
         document,
-        "Наборы CESNET доступны через DataZoo: https://github.com/CESNET/cesnet-datazoo. Скрипты, таблицы и независимый пересчёт приложены к рукописи. Репозиторий: https://github.com/eveeny93-hash/---.",
+        "Наборы CESNET доступны через DataZoo: https://github.com/CESNET/cesnet-datazoo. Скрипты, таблицы и независимый пересчёт приложены к рукописи. Репозиторий: https://github.com/eveeny93-hash/article.",
     )
     add_h(document, "Этическое одобрение")
     add_p(
