@@ -1,0 +1,80 @@
+{
+  "data": "data/cesnet-tls22_xs_n100000_seed42.parquet",
+  "positive": "microsoft-update",
+  "positive_category": "Software updates",
+  "positive_sweep": "google-www,office-365,microsoft-update,seznam-media",
+  "windows": "5,10,20,30",
+  "main_window": 10,
+  "max_wait_ms": 500.0,
+  "c_fp": 20.0,
+  "c_fn": 1.0,
+  "max_train": 20000,
+  "train_sizes": [
+    5000,
+    10000,
+    20000
+  ],
+  "aux_train_sizes": [
+    20000
+  ],
+  "full_models_size": 20000,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "models": "rf,gb,svm,knn,mlp,lr,dt",
+  "jobs": 4,
+  "resume": true,
+  "bootstrap": 500,
+  "folds": 3,
+  "cost_ratios": [
+    5.0,
+    10.0,
+    20.0,
+    50.0,
+    100.0
+  ],
+  "observation_cost_legit": 0.2,
+  "observation_cost_target": 0.4,
+  "obs_legit_grid": [
+    0.05,
+    0.1,
+    0.2,
+    0.5
+  ],
+  "obs_target_grid": [
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "delay_cost_per_ms": 0.0,
+  "save_probabilities": true,
+  "calendar_group": "date",
+  "out": "results/run_cesnet-tls22-100k",
+  "synthetic": false,
+  "train_sizes_explicit": true,
+  "input_sha256": "456690f7f43238c50bcc2f72ee4cb3df0eadf7c5d2d981fd7a7451b895599565",
+  "selected_model_names": [
+    "Random Forest",
+    "SVM (RBF)",
+    "k-NN",
+    "Градиентный бустинг",
+    "Дерево решений",
+    "Логистическая регрессия",
+    "Нейронная сеть (MLP)"
+  ],
+  "curve_model_names": [
+    "Random Forest",
+    "Градиентный бустинг"
+  ],
+  "calendar_split": false,
+  "n_calendar_groups": null,
+  "runtime_environment": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+    "logical_cpu_count": 8,
+    "python": "3.11.9"
+  }
+}

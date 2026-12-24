@@ -10,6 +10,8 @@ _*.py
 !**/__init__.py
 *_EXTRACT.txt
 статья исправленная 2.docx
+Статья исправленная.docx
+Статья исправленная.pdf
 ARTICLE_FINAL.docx
 ARTICLE_FINAL.pdf
 REVIEWER_RESPONSE.docx
@@ -25,6 +27,8 @@ data/*
 !data/cesnet-quic22_s_n1000000_seed42_manifest.json
 !data/cesnet-tls22_xs_n200000_seed42_perdate.parquet
 !data/cesnet-tls22_xs_n200000_seed42_perdate_manifest.json
+!data/cesnet-tls22_xs_n100000_seed42.parquet
+!data/cesnet-tls22_xs_n100000_seed42_manifest.json
 
 # Keep generated experiment outputs and article tables visible to Git.
 !results/

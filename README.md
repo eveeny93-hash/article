@@ -16,6 +16,7 @@
 
 - `results/run_cesnet-quic22/` — основной прогон QUIC на 100 000 потоков
 - `results/run_cesnet-tls22/` — TLS на 200 000 потоков
+- `results/run_cesnet-tls22-100k/` — повторный TLS-прогон на 100 000 потоков
 - `results/run_cesnet-quic22-S-1m/` — QUIC на 1 000 000 потоков
 - `results/weekly_holdout/weekly_holdout.csv` — недельный перенос
 - `per_seed/` — отдельные seed
@@ -27,10 +28,11 @@
 - `data/cesnet-quic22_xs_n100000_seed42.parquet`
 - `data/cesnet-quic22_s_n1000000_seed42.parquet`
 - `data/cesnet-tls22_xs_n200000_seed42_perdate.parquet`
+- `data/cesnet-tls22_xs_n100000_seed42.parquet`
 
 Полные HDF5-наборы DataZoo не публикуются из-за объёма. Их можно получить по `DATASET_SETUP.md`.
 
-Экспорт CESNET-TLS22 на 100 000 потоков из исходной подачи отсутствует, поэтому прежние TLS-значения 14,9% и 15,4% независимо не подтверждаются.
+Повторный экспорт CESNET-TLS22 на 100 000 потоков сохранён в `data/cesnet-tls22_xs_n100000_seed42.parquet`. Сопоставление с исходными TLS-значениями 14,9% и 15,4% записано в `results/tls_100k_original_comparison.csv`. Эти исходные проценты точно не воспроизвелись.
 
 ## Установка
 

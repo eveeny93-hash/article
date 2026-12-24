@@ -35,8 +35,10 @@ def revise() -> int:
         ROOT / "data" / "cesnet-quic22_xs_n100000_seed42.parquet",
         ROOT / "data" / "cesnet-quic22_s_n1000000_seed42.parquet",
         ROOT / "data" / "cesnet-tls22_xs_n200000_seed42_perdate.parquet",
+        ROOT / "data" / "cesnet-tls22_xs_n100000_seed42.parquet",
         ROOT / "results" / "run_cesnet-quic22",
         ROOT / "results" / "run_cesnet-tls22",
+        ROOT / "results" / "run_cesnet-tls22-100k",
     ]
     missing = [str(path) for path in required if not path.exists()]
     if missing:
@@ -110,6 +112,18 @@ def revise() -> int:
             str(PYTHON),
             "experiments/independent_gain_recalc.py",
             "--data",
+            "data/cesnet-tls22_xs_n100000_seed42.parquet",
+            "--results",
+            "results/run_cesnet-tls22-100k",
+            "--out",
+            "results/independent_tls_100k",
+        ]
+    )
+    run(
+        [
+            str(PYTHON),
+            "experiments/independent_gain_recalc.py",
+            "--data",
             "data/cesnet-quic22_s_n1000000_seed42.parquet",
             "--results",
             "results/independent_quic_s1m",
@@ -155,6 +169,7 @@ def revise() -> int:
             ROOT / "data" / "cesnet-quic22_xs_n100000_seed42.parquet",
             ROOT / "data" / "cesnet-quic22_s_n1000000_seed42.parquet",
             ROOT / "data" / "cesnet-tls22_xs_n200000_seed42_perdate.parquet",
+            ROOT / "data" / "cesnet-tls22_xs_n100000_seed42.parquet",
         ]
     }
     report = {

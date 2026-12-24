@@ -4,7 +4,8 @@
   "input_checksums": {
     "data\\cesnet-quic22_xs_n100000_seed42.parquet": "8ad45648fce63d14a0dbbc2be64d7037d1e3422ad34a869b9433d3549f8d55c1",
     "data\\cesnet-quic22_s_n1000000_seed42.parquet": "87a2f65522b63559dd5e91718b0a015c7ed69accf8700afe560d2a28a9d6308b",
-    "data\\cesnet-tls22_xs_n200000_seed42_perdate.parquet": "e7935af15b08f8a9346fdc7f4391b04afac52b45538b3467b0e823db5b83c6f5"
+    "data\\cesnet-tls22_xs_n200000_seed42_perdate.parquet": "e7935af15b08f8a9346fdc7f4391b04afac52b45538b3467b0e823db5b83c6f5",
+    "data\\cesnet-tls22_xs_n100000_seed42.parquet": "456690f7f43238c50bcc2f72ee4cb3df0eadf7c5d2d981fd7a7451b895599565"
   },
-  "tls_100k_export_present": false
+  "tls_100k_export_present": true
 }

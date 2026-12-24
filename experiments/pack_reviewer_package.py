@@ -11,9 +11,14 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "REVIEWER_PACKAGE.zip"
 CHECKSUMS = ROOT / "SHA256SUMS.txt"
 
+ARTICLE_SOURCE = "ARTICLE_FINAL.docx"
+ARTICLE_ARCHIVE_NAME = "Статья исправленная.docx"
+ARTICLE_PDF_SOURCE = "ARTICLE_FINAL.pdf"
+ARTICLE_PDF_ARCHIVE_NAME = "Статья исправленная.pdf"
+
 INCLUDE_FILES = [
-    "ARTICLE_FINAL.docx",
-    "ARTICLE_FINAL.pdf",
+    ARTICLE_SOURCE,
+    ARTICLE_PDF_SOURCE,
     "REVIEWER_RESPONSE.docx",
     "README_REVIEWER.md",
     "REVISION_REPORT.md",
@@ -45,6 +50,9 @@ INCLUDE_FILES = [
     "data/cesnet-quic22_s_n1000000_seed42_manifest.json",
     "data/cesnet-tls22_xs_n200000_seed42_perdate.parquet",
     "data/cesnet-tls22_xs_n200000_seed42_perdate_manifest.json",
+    "data/cesnet-tls22_xs_n100000_seed42.parquet",
+    "data/cesnet-tls22_xs_n100000_seed42_manifest.json",
+    "results/tls_100k_original_comparison.csv",
 ]
 
 INCLUDE_DIRS = [
@@ -56,6 +64,8 @@ INCLUDE_DIRS = [
     "figures",
     "results/independent_quic_100k",
     "results/independent_tls_200k",
+    "results/independent_tls_100k",
+    "results/run_cesnet-tls22-100k",
     "results/independent_quic_s1m",
     "results/weekly_holdout",
     "results/run_cesnet-quic22",
@@ -108,19 +118,28 @@ def sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
+def archive_name(path: Path) -> str:
+    relative = path.relative_to(ROOT).as_posix()
+    if relative == ARTICLE_SOURCE:
+        return ARTICLE_ARCHIVE_NAME
+    if relative == ARTICLE_PDF_SOURCE:
+        return ARTICLE_PDF_ARCHIVE_NAME
+    return relative
+
+
 def main() -> int:
     missing = [name for name in INCLUDE_FILES if not (ROOT / name).exists()]
     if missing:
         raise SystemExit("Missing required files:\n" + "\n".join(missing))
     files = iter_files()
-    lines = [f"{sha256(path)}  {path.relative_to(ROOT).as_posix()}" for path in files]
+    lines = [f"{sha256(path)}  {archive_name(path)}" for path in files]
     CHECKSUMS.write_text("\n".join(lines) + "\n", encoding="utf-8")
     files.append(CHECKSUMS)
     if OUT.exists():
         OUT.unlink()
     with zipfile.ZipFile(OUT, "w", compression=zipfile.ZIP_DEFLATED) as archive:
         for path in files:
-            archive.write(path, path.relative_to(ROOT).as_posix())
+            archive.write(path, archive_name(path))
     print(f"Wrote {OUT} ({OUT.stat().st_size} bytes, {len(files)} files)")
     return 0
 

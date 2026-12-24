@@ -59,6 +59,46 @@ CESNET-TLS22 200k,"TLS mixed-counter scenario, not useful bytes",seznam-media,Г
 CESNET-TLS22 200k,"TLS mixed-counter scenario, not useful bytes",seznam-media,Градиентный бустинг,20.0,3,3.5294487385926185,6.170584390344126,3.2639833905271147,5.996137723344052
 CESNET-TLS22 200k,"TLS mixed-counter scenario, not useful bytes",seznam-media,Градиентный бустинг,50.0,3,-7.596249846830247,4.599950432014274,-7.700483546052328,4.775488916823126
 CESNET-TLS22 200k,"TLS mixed-counter scenario, not useful bytes",seznam-media,Градиентный бустинг,100.0,3,-12.791186229193519,12.532273981026103,-12.801705708971113,12.524667904965787
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",google-www,Random Forest,5.0,3,37.616020162510765,2.606139344924417,37.58521699495964,2.528121720215451
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",google-www,Random Forest,10.0,3,32.16425559004319,5.715488332205865,32.051840390797025,5.721591936513264
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",google-www,Random Forest,20.0,3,26.538110218722323,10.811884184270426,26.305749650863977,10.887342298638226
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",google-www,Random Forest,50.0,3,6.54546370841486,28.641282229072207,6.2950401222791355,28.649337653031782
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",google-www,Random Forest,100.0,3,-23.86122576326891,57.897420188896234,-24.111649349404626,57.90579244368312
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",google-www,Градиентный бустинг,5.0,3,38.58360744071539,1.8969398022439978,38.55929715928263,1.8016112461464704
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",google-www,Градиентный бустинг,10.0,3,33.366881350036635,1.1415106919706823,33.137770882622796,1.1086370431376444
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",google-www,Градиентный бустинг,20.0,3,27.159585161411798,2.699366536470002,26.827952172653713,2.7064824488104327
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",google-www,Градиентный бустинг,50.0,3,13.853903645659136,9.404904297602858,13.48445759681986,9.422722043762164
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",google-www,Градиентный бустинг,100.0,3,-1.774673150568488,25.18468181332995,-2.201965696731451,25.210251725558457
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",microsoft-update,Random Forest,5.0,3,50.160033407889365,0.5306892463742103,50.10357930133089,0.637139860369303
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",microsoft-update,Random Forest,10.0,3,49.75862830316788,1.0377754095379421,49.685784335009544,1.1317593013455556
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",microsoft-update,Random Forest,20.0,3,49.106407446441445,2.1212835457132364,49.034370289887214,2.2151105914359124
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",microsoft-update,Random Forest,50.0,3,47.19982975340045,5.423006119441158,47.12779259684621,5.516408118904997
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",microsoft-update,Random Forest,100.0,3,44.02220026499881,10.926638451501018,43.95016310844456,11.019891614669213
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",microsoft-update,Градиентный бустинг,5.0,3,48.88880333547264,0.5234768401747949,48.74693775643525,0.6359325169305171
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",microsoft-update,Градиентный бустинг,10.0,3,48.15259521799641,1.4133268804816805,47.99426566767597,1.553271429989567
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",microsoft-update,Градиентный бустинг,20.0,3,46.84801992128734,2.8844758754725928,46.687503369493264,3.0217341972501073
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",microsoft-update,Градиентный бустинг,50.0,3,43.03486453520535,7.250319492056377,42.87434798341129,7.386708538978632
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",microsoft-update,Градиентный бустинг,100.0,3,36.67960555840205,14.530298821042074,36.51908900660798,14.666356187961966
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",office-365,Random Forest,5.0,3,25.1067625842159,0.8725032595267055,22.51171690602368,0.9143031012305035
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",office-365,Random Forest,10.0,3,21.541916390544866,4.3009743516220835,18.819528119140603,4.357568090017457
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",office-365,Random Forest,20.0,3,15.161032493844218,4.24452399357727,12.388501017434542,4.312712382239586
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",office-365,Random Forest,50.0,3,5.006737775923024,4.349596404128851,2.2696823591889377,4.271959787552063
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",office-365,Random Forest,100.0,3,-3.241094409083505,5.571547994306735,-5.886200626290846,5.620930433807034
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",office-365,Градиентный бустинг,5.0,3,23.91504438773083,2.0860984998992147,21.418780146210295,1.818791727917233
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",office-365,Градиентный бустинг,10.0,3,18.574839362045182,0.43626529945071885,15.984706373859078,0.6889137290787408
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",office-365,Градиентный бустинг,20.0,3,16.55360021252039,3.6669265121823558,13.904380565676862,3.4738725895891336
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",office-365,Градиентный бустинг,50.0,3,14.096439979878994,1.3340108808134639,11.713386358405321,1.6232144713868566
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",office-365,Градиентный бустинг,100.0,3,7.179979261279745,9.328561427593138,4.949184053172655,9.383620719729125
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",seznam-media,Random Forest,5.0,3,10.79068593674301,3.584702646381699,9.957635714770202,3.5847159557198265
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",seznam-media,Random Forest,10.0,3,3.1012517619229025,1.719761515458557,2.3462376684446062,1.9455733786654643
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",seznam-media,Random Forest,20.0,3,-6.3826612422087186,4.566001230825466,-6.9594952955265725,4.6078772112099715
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",seznam-media,Random Forest,50.0,3,-11.958966532809123,4.132676712687153,-12.274940616569467,4.14031056070473
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",seznam-media,Random Forest,100.0,3,-8.463703337278126,1.2809165212419826,-8.570420167224848,1.1730438789214586
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",seznam-media,Градиентный бустинг,5.0,3,18.406815338547336,5.462764214258904,17.923806651049095,5.494841268449983
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",seznam-media,Градиентный бустинг,10.0,3,9.22844638546159,7.118487562545531,8.819912132510531,7.242104396816279
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",seznam-media,Градиентный бустинг,20.0,3,3.2588137818397525,6.784447827269943,3.1644914298644022,6.787210414000825
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",seznam-media,Градиентный бустинг,50.0,3,-6.037948707459381,6.304870830177032,-6.127725596055721,6.224244100994345
+CESNET-TLS22 100k,"TLS mixed-counter scenario, not useful bytes",seznam-media,Градиентный бустинг,100.0,3,-22.856846090657672,16.22244596785325,-22.902736752200965,16.19371821325073
 CESNET-QUIC22 S 1m,packet-share consistent for QUIC,google-services,Random Forest,5.0,3,28.235212141961327,0.35941374914858715,26.41871612023429,0.3568454510619524
 CESNET-QUIC22 S 1m,packet-share consistent for QUIC,google-services,Random Forest,10.0,3,27.043543564419608,0.9438633329101983,25.251852252187934,0.9282694276998202
 CESNET-QUIC22 S 1m,packet-share consistent for QUIC,google-services,Random Forest,20.0,3,25.322674320119017,1.628365410735956,23.608628980494654,1.539673427029863

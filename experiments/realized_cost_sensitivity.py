@@ -170,6 +170,12 @@ def main() -> int:
             "TLS mixed-counter scenario, not useful bytes",
         ),
         (
+            ROOT / "data" / "cesnet-tls22_xs_n100000_seed42.parquet",
+            ROOT / "results" / "run_cesnet-tls22-100k",
+            "CESNET-TLS22 100k",
+            "TLS mixed-counter scenario, not useful bytes",
+        ),
+        (
             ROOT / "data" / "cesnet-quic22_s_n1000000_seed42.parquet",
             ROOT / "results" / "independent_quic_s1m",
             "CESNET-QUIC22 S 1m",

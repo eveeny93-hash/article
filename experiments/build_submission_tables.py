@@ -27,12 +27,17 @@ def load_all_results(directory: Path) -> pd.DataFrame:
     return pd.concat(frames, ignore_index=True) if frames else pd.DataFrame()
 
 
-def table_1_classification(quic_100k: pd.DataFrame, tls_200k: pd.DataFrame) -> pd.DataFrame:
+def table_1_classification(
+    quic_100k: pd.DataFrame, tls_200k: pd.DataFrame, tls_100k: pd.DataFrame | None = None
+) -> pd.DataFrame:
     rows = []
-    for dataset, frame, n_total in (
+    specs = [
         ("CESNET-QUIC22 XS", quic_100k, 100000),
         ("CESNET-TLS22 200k per-date", tls_200k, 200000),
-    ):
+    ]
+    if tls_100k is not None and not tls_100k.empty:
+        specs.append(("CESNET-TLS22 100k row-order", tls_100k, 100000))
+    for dataset, frame, n_total in specs:
         if frame.empty:
             continue
         part = frame[(frame["n_pkts"] == 10) & (frame["max_train"] == 20000)]
@@ -181,6 +186,7 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--quic-100k", default="results/run_cesnet-quic22")
     parser.add_argument("--tls-200k", default="results/run_cesnet-tls22")
+    parser.add_argument("--tls-100k", default="results/run_cesnet-tls22-100k")
     parser.add_argument("--quic-s1m", default="results/run_cesnet-quic22-S-1m")
     parser.add_argument("--weekly", default="results/weekly_holdout/weekly_holdout.csv")
     parser.add_argument("--out", default=".")
@@ -188,13 +194,20 @@ def main() -> int:
     out = Path(args.out)
     quic_100k = load_all_results(Path(args.quic_100k))
     tls_200k = load_all_results(Path(args.tls_200k))
+    tls_100k_dir = Path(args.tls_100k)
+    tls_100k = load_all_results(tls_100k_dir) if tls_100k_dir.exists() else pd.DataFrame()
     quic_s1m = load_all_results(Path(args.quic_s1m))
-    table1 = table_1_classification(quic_100k, tls_200k)
+    table1 = table_1_classification(quic_100k, tls_200k, tls_100k)
     independent_tables = [
         table_2_from_independent(
             Path("results/independent_quic_100k/summary_independent.csv"),
             "CESNET-QUIC22 XS 100k",
             "packet-share consistent for QUIC",
+        ),
+        table_2_from_independent(
+            Path("results/independent_tls_100k/summary_independent.csv"),
+            "CESNET-TLS22 100k",
+            "TLS mixed-counter scenario, not useful bytes",
         ),
         table_2_from_independent(
             Path("results/independent_tls_200k/summary_independent.csv"),
@@ -221,6 +234,7 @@ def main() -> int:
     per_seed = out / "per_seed"
     export_per_seed(quic_100k, per_seed, "quic100k")
     export_per_seed(tls_200k, per_seed, "tls200k")
+    export_per_seed(tls_100k, per_seed, "tls100k")
     export_per_seed(quic_s1m, per_seed, "quics1m")
     weekly = pd.read_csv(args.weekly)
     weekly.to_csv(per_seed / "weekly_holdout_all_seeds.csv", index=False)
@@ -231,6 +245,7 @@ def main() -> int:
         "sources": {
             "quic_100k": args.quic_100k,
             "tls_200k": args.tls_200k,
+            "tls_100k": args.tls_100k,
             "quic_s1m": args.quic_s1m,
             "weekly": args.weekly,
         },

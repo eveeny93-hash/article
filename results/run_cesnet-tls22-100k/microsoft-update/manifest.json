@@ -1,0 +1,46 @@
+{
+  "synthetic": false,
+  "synthetic_warning": null,
+  "dataset": "C:\\Users\\desup\\OneDrive\\Рабочий стол\\Учеба\\Программа для статьи\\data\\cesnet-tls22_xs_n100000_seed42.parquet",
+  "input_sha256": "456690f7f43238c50bcc2f72ee4cb3df0eadf7c5d2d981fd7a7451b895599565",
+  "positive_label": "microsoft-update",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "train_sizes": [
+    5000,
+    10000,
+    20000
+  ],
+  "windows": [
+    5,
+    10,
+    20,
+    30
+  ],
+  "folds": 3,
+  "calendar_split": false,
+  "n_calendar_groups": null,
+  "packages": {
+    "numpy": "2.1.3",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.9.2",
+    "requests": "2.32.3",
+    "threadpoolctl": "3.8.0",
+    "cesnet-datazoo": "0.2.0"
+  },
+  "runtime": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+    "logical_cpu_count": 8,
+    "python": "3.11.9"
+  },
+  "group_fields_available": [],
+  "group_overlap_audit": "not available: input export has no recognized client/ASN/domain grouping fields",
+  "independent_flows": "not established by temporal split; group overlap is diagnostic only"
+}
