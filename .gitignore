@@ -10,6 +10,10 @@ _*.py
 !**/__init__.py
 *_EXTRACT.txt
 статья исправленная 2.docx
+ARTICLE_FINAL.docx
+ARTICLE_FINAL.pdf
+REVIEWER_RESPONSE.docx
+README_REVIEWER.md
 results/_confirm_s1m_recalc/
 results/_verify*/
 
